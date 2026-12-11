@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { CoupleCard } from "@/components/couple-card";
 import { HeroReel } from "@/components/hero-reel";
+import { MakerMarquee } from "@/components/maker-marquee";
 import { coverOf } from "@/components/look-card";
 import { Reveal } from "@/components/reveal";
 import { InstagramIcon } from "@/components/social-links";
@@ -51,9 +52,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const services = bySort(store.services.filter((service) => service.published)).slice(0, 3);
   const steps = bySort(store.process);
   const quotes = bySort(store.quotes.filter((quote) => quote.published)).slice(0, 3);
-  const houses = store.settings.showCollaborators
-    ? bySort(store.collaborators.filter((item) => item.published))
-    : [];
+  const makers = bySort(store.collaborators.filter((item) => item.published && item.name.trim()))
+    .map((item) => ({ name: item.name, url: item.url }))
+    .sort((a, b) => {
+      const clean = (name: string) => (/^[A-Za-z]/.test(name) ? name : `zzz${name}`);
+      return clean(a.name).localeCompare(clean(b.name), undefined, { sensitivity: "base" });
+    });
 
   return (
     <div>
@@ -107,6 +111,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           ) : null}
         </div>
       </section>
+
+      <MakerMarquee label={t("workedWith")} people={makers} />
 
       {folders.length ? (
         <section className="border-t border-line">
@@ -214,27 +220,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                     {quote.name}
                     {text(quote.detail, locale) ? ` · ${text(quote.detail, locale)}` : ""}
                   </p>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </section>
-      ) : null}
-
-      {houses.length ? (
-        <section className="border-t border-line">
-          <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
-            <p className="text-[0.68rem] uppercase tracking-[0.22em] text-muted">{t("houses")}</p>
-            <ul className="mt-8 flex flex-wrap gap-x-8 gap-y-3">
-              {houses.map((house) => (
-                <li key={house.id} className="type-heading">
-                  {house.url ? (
-                    <a href={house.url} target="_blank" rel="noreferrer">
-                      {house.name}
-                    </a>
-                  ) : (
-                    house.name
-                  )}
                 </li>
               ))}
             </ul>

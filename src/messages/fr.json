@@ -56,6 +56,7 @@
     "decline": "Refuser"
   },
   "home": {
+    "workedWith": "Collaborations",
     "selected": "Portfolio",
     "allPortfolios": "Tous les portfolios",
     "seePortfolios": "Voir les portfolios",

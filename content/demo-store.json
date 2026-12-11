@@ -3,7 +3,7 @@
     "enquiryEmail": "hello@ayamsstyles.com",
     "instagramUrl": "https://www.instagram.com/ayamsstyles/",
     "tiktokUrl": "",
-    "showCollaborators": false,
+    "showCollaborators": true,
     "showWhatsapp": false,
     "whatsappNumber": ""
   },

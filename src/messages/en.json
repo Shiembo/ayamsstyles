@@ -56,6 +56,7 @@
     "decline": "Decline"
   },
   "home": {
+    "workedWith": "Worked with",
     "selected": "Portfolio",
     "allPortfolios": "All portfolios",
     "seePortfolios": "See the portfolios",
