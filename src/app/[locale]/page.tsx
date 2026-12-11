@@ -93,8 +93,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/brand/portrait.jpg"
-                alt="AYAMS"
-                className="mt-6 h-44 w-32 object-cover object-top ring-1 ring-gold/70"
+                alt="AYAMS bridal stylist intro card"
+                width={1350}
+                height={1688}
+                className="mt-6 h-auto w-full max-w-sm object-contain ring-1 ring-gold/70"
               />
             </div>
           </div>
