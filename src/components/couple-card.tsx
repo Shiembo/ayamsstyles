@@ -8,13 +8,11 @@ export function CoupleCard({
   weddings,
   locale,
   label,
-  large = false,
 }: {
   couple: Couple;
   weddings: Look[];
   locale: Locale;
   label: (category: Category) => string;
-  large?: boolean;
 }) {
   const cover = folderCover(weddings);
   const line = folderLine(weddings, label);
@@ -27,10 +25,10 @@ export function CoupleCard({
           <img
             src={cover.path}
             alt={text(cover.alt, locale) || name}
-            className={`w-full object-cover transition duration-700 ease-out group-hover:scale-[1.03] ${large ? "aspect-[16/10]" : "aspect-[4/5]"}`}
+            className="aspect-[3/4] w-full object-cover object-top transition duration-700 ease-out group-hover:scale-[1.03]"
           />
         ) : (
-          <div className={`flex items-end bg-surface p-6 ${large ? "aspect-[16/10]" : "aspect-[4/5]"}`}>
+          <div className="flex aspect-[3/4] items-end bg-surface p-6">
             <span className="type-heading">{name}</span>
           </div>
         )}

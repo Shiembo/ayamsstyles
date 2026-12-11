@@ -83,11 +83,19 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
               <br />
               STYLES
             </h1>
-            <div className="arrive mt-8 flex flex-col items-start gap-5 border-t border-gold/40 pt-6 sm:flex-row sm:items-end sm:justify-between" style={{ animationDelay: "160ms" }}>
-              <p className="max-w-sm text-sm leading-6">{text(store.story.tagline, locale)}</p>
-              <Link href="/enquire" className="border-b border-gold pb-1 text-[0.72rem] uppercase tracking-[0.22em] text-gold">
-                {t("closing")}
-              </Link>
+            <div className="arrive mt-8 border-t border-gold/40 pt-6" style={{ animationDelay: "160ms" }}>
+              <div className="flex flex-col items-start gap-5 sm:flex-row sm:items-end sm:justify-between">
+                <p className="max-w-sm text-sm leading-6">{text(store.story.tagline, locale)}</p>
+                <Link href="/enquire" className="border-b border-gold pb-1 text-[0.72rem] uppercase tracking-[0.22em] text-gold">
+                  {t("closing")}
+                </Link>
+              </div>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/brand/portrait.jpg"
+                alt="AYAMS"
+                className="mt-6 h-44 w-32 object-cover object-top ring-1 ring-gold/70"
+              />
             </div>
           </div>
           {slides.length ? (
@@ -135,10 +143,10 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   {t("allPortfolios")}
                 </Link>
               </div>
-              <ul className="mt-10 grid gap-x-6 gap-y-14 md:grid-cols-2">
-                {folders.map(({ couple, weddings }, index) => (
-                  <li key={couple.id} className={index === 0 ? "md:col-span-2" : ""}>
-                    <CoupleCard couple={couple} weddings={weddings} locale={locale} label={label} large={index === 0} />
+              <ul className="mt-10 grid gap-x-8 gap-y-14 sm:grid-cols-2">
+                {folders.map(({ couple, weddings }) => (
+                  <li key={couple.id}>
+                    <CoupleCard couple={couple} weddings={weddings} locale={locale} label={label} />
                   </li>
                 ))}
               </ul>

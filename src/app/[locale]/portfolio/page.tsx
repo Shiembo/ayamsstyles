@@ -29,7 +29,7 @@ export default async function PortfolioPage({ params }: { params: Promise<{ loca
     <div>
       <PageIntro title={t("title")} lede={t("lede")} />
       {folders.length ? (
-        <ul className="mx-auto grid max-w-6xl gap-x-6 gap-y-14 px-5 pb-24 md:grid-cols-2 md:px-8">
+        <ul className="mx-auto grid max-w-6xl gap-x-8 gap-y-14 px-5 pb-24 sm:grid-cols-2 md:px-8">
           {folders.map(({ couple, weddings }) => (
             <li key={couple.id}>
               <CoupleCard couple={couple} weddings={weddings} locale={locale} label={label} />

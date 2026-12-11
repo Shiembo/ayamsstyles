@@ -9,6 +9,7 @@ import { ThemeToggle } from "./theme-toggle";
 
 const links = [
   ["portfolio", "/portfolio"],
+  ["illustrations", "/illustrations"],
   ["services", "/services"],
   ["process", "/process"],
   ["about", "/about"],
@@ -33,11 +34,11 @@ export function SiteHeader() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5 md:px-8">
         <Link href="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
           <Logo size={36} className="ring-1 ring-line" />
-          <span className="type-brand hidden md:inline">AYAMSSTYLES</span>
+          <span className="type-brand hidden xl:inline">AYAMSSTYLES</span>
         </Link>
-        <nav className="hidden items-center gap-5 lg:flex" aria-label="Primary">
+        <nav className="hidden items-center gap-4 lg:flex xl:gap-5" aria-label="Primary">
           {links.map(([key, href]) => (
-            <Link key={key} href={href} className="nav-link text-[0.68rem] uppercase tracking-[0.18em]">
+            <Link key={key} href={href} className="nav-link text-[0.62rem] uppercase tracking-[0.14em] xl:text-[0.68rem] xl:tracking-[0.16em]">
               {t(key)}
             </Link>
           ))}

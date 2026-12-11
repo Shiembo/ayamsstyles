@@ -65,22 +65,22 @@ export default async function CouplePage({
               {sketches.length ? (
                 <div className="mt-8">
                   <p className="mb-4 text-[0.68rem] uppercase tracking-[0.16em] text-muted">{lookT("thePage")}</p>
-                  <ul className="grid gap-4 sm:grid-cols-2">
+                  <ul className={`grid gap-6 ${sketches.length > 1 ? "sm:grid-cols-2" : "max-w-md"}`}>
                     {sketches.map((image) => (
                       <li key={image.id}>
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={image.path} alt={text(image.alt, locale) || name} className="aspect-[4/5] w-full object-cover" />
+                        <img src={image.path} alt={text(image.alt, locale) || name} className="aspect-[3/4] w-full object-cover object-top" />
                       </li>
                     ))}
                   </ul>
                 </div>
               ) : null}
               {finished.length ? (
-                <ul className={`grid gap-4 ${finished.length > 1 ? "sm:grid-cols-2" : "max-w-xl"} ${sketches.length ? "mt-4" : "mt-8"}`}>
+                <ul className={`grid gap-6 ${finished.length > 1 ? "sm:grid-cols-2" : "max-w-md"} ${sketches.length ? "mt-4" : "mt-8"}`}>
                   {finished.map((image) => (
                     <li key={image.id}>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={image.path} alt={text(image.alt, locale) || name} className="aspect-[4/5] w-full object-cover" />
+                      <img src={image.path} alt={text(image.alt, locale) || name} className="aspect-[3/4] w-full object-cover object-top" />
                     </li>
                   ))}
                 </ul>
