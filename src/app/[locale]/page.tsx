@@ -32,7 +32,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const portfolio = await getTranslations("portfolio");
   const store = await getStore();
   const looks = publishedLooks(store.looks);
-  const folders = portfolioOf(store);
+  const folders = portfolioOf(store).slice(0, 4);
   const label = (category: Category) => portfolio(`categories.${category}`);
   const slides = looks.flatMap((look) => {
     const cover = coverOf(look);
@@ -112,31 +112,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </div>
       </section>
 
-      {pair && sketch ? (
-        <section className="border-t border-line">
-          <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
-            <p className="text-[0.68rem] uppercase tracking-[0.22em] text-muted">{t("fromPage")}</p>
-            <div className="mt-10 grid items-start gap-10 md:grid-cols-[0.8fr_1.2fr]">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={sketch.path}
-                alt={text(sketch.alt, locale) || t("fromPage")}
-                className="aspect-[4/5] w-full object-cover object-top"
-              />
-              <div>
-                <p className="max-w-xl text-sm leading-7">{t("illustrationSnippet")}</p>
-                <Link href="/illustrations" className="mt-6 inline-block text-[0.68rem] uppercase tracking-[0.16em] text-accent">
-                  {t("illustrationLink")}
-                </Link>
-              </div>
-            </div>
-            <Link href="/portfolio" className="mt-12 inline-block border-b border-gold pb-1 text-[0.72rem] uppercase tracking-[0.22em] text-accent">
-              {t("seePortfolios")}
-            </Link>
-          </div>
-        </section>
-      ) : null}
-
       {folders.length ? (
         <section className="border-t border-line">
           <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
@@ -158,6 +133,28 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           </div>
         </section>
       ) : null}
+
+      <section className="border-t border-line">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
+          <p className="text-[0.68rem] uppercase tracking-[0.22em] text-muted">{t("fromPage")}</p>
+          <div className="mt-10 grid items-start gap-10 md:grid-cols-[0.8fr_1.2fr]">
+            {sketch ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img
+                src={sketch.path}
+                alt={text(sketch.alt, locale) || t("fromPage")}
+                className="aspect-[4/5] w-full object-cover object-top"
+              />
+            ) : null}
+            <div>
+              <p className="max-w-xl text-sm leading-7">{t("illustrationSnippet")}</p>
+              <Link href="/illustrations" className="mt-6 inline-block text-[0.68rem] uppercase tracking-[0.16em] text-accent">
+                {t("illustrationLink")}
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
 
       <section className="border-t border-line bg-surface">
         <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">
