@@ -1446,8 +1446,8 @@
         "fr": "His Muse: Pastel Perfection"
       },
       "story": {
-        "en": "His Muse: Pastel Perfection. The Akinyemi's Love in Pastels. Bride: @gr8tful_a. Groom: @official.abiolaa. Couple styling and creative direction by AYAMSSTYLES.",
-        "fr": "His Muse: Pastel Perfection. The Akinyemi's Love in Pastels. Mariée : @gr8tful_a. Marié : @official.abiolaa. Stylisme du couple et direction créative par AYAMSSTYLES."
+        "en": "His Muse: Pastel Perfection. The Akinyemi's Love in Pastels. Bride: @gr8tful_a. Groom: @official.abiolaa. Couple styling and creative direction by AYAMSSTYLES. Barbie in her happily-ever-after era.",
+        "fr": "His Muse: Pastel Perfection. The Akinyemi's Love in Pastels. Mariée : @gr8tful_a. Marié : @official.abiolaa. Stylisme du couple et direction créative par AYAMSSTYLES. Barbie in her happily-ever-after era."
       },
       "images": [
         {
@@ -1589,6 +1589,36 @@
             "en": "His Muse: Pastel Perfection",
             "fr": "His Muse: Pastel Perfection"
           }
+        },
+        {
+          "id": "img-pastel-barbie-14",
+          "path": "/work/akinyemi/barbie-01.jpg",
+          "kind": "finished",
+          "sort": 14,
+          "alt": {
+            "en": "Barbie in her happily-ever-after era",
+            "fr": "Barbie in her happily-ever-after era"
+          }
+        },
+        {
+          "id": "img-pastel-barbie-15",
+          "path": "/work/akinyemi/barbie-02.jpg",
+          "kind": "finished",
+          "sort": 15,
+          "alt": {
+            "en": "Barbie in her happily-ever-after era",
+            "fr": "Barbie in her happily-ever-after era"
+          }
+        },
+        {
+          "id": "img-pastel-barbie-16",
+          "path": "/work/akinyemi/barbie-03.jpg",
+          "kind": "finished",
+          "sort": 16,
+          "alt": {
+            "en": "Barbie in her happily-ever-after era",
+            "fr": "Barbie in her happily-ever-after era"
+          }
         }
       ],
       "credits": [
@@ -1721,6 +1751,36 @@
           "alt": {
             "en": "She is an exquisite expression of femininity in full bloom.",
             "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        },
+        {
+          "id": "img-bloom-extra-07",
+          "path": "/work/akinyemi/bloom-extra-01.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "Full bloom detail",
+            "fr": "Full bloom detail"
+          }
+        },
+        {
+          "id": "img-bloom-extra-08",
+          "path": "/work/akinyemi/bloom-extra-02.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "Full bloom detail",
+            "fr": "Full bloom detail"
+          }
+        },
+        {
+          "id": "img-bloom-extra-09",
+          "path": "/work/akinyemi/bloom-extra-03.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "Full bloom detail",
+            "fr": "Full bloom detail"
           }
         }
       ],
