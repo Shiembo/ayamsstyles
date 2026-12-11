@@ -2078,8 +2078,8 @@
         "fr": "A S H A x F I D E L I S"
       },
       "story": {
-        "en": "A S H A x F I D E L I S. Bride: @asha_malima.",
-        "fr": "A S H A x F I D E L I S. Mariée : @asha_malima."
+        "en": "A S H A x F I D E L I S. Bride: @asha_malima. A S H A … S P A R K L E.",
+        "fr": "A S H A x F I D E L I S. Mariée : @asha_malima. A S H A … S P A R K L E."
       },
       "images": [
         {
@@ -2110,6 +2110,56 @@
           "alt": {
             "en": "A S H A and F I D E L I S",
             "fr": "A S H A and F I D E L I S"
+          }
+        },
+        {
+          "id": "img-asha-sp-03",
+          "path": "/work/asha-fidelis/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "A S H A … S P A R K L E",
+            "fr": "A S H A … S P A R K L E"
+          }
+        },
+        {
+          "id": "img-asha-sp-04",
+          "path": "/work/asha-fidelis/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "A S H A … S P A R K L E",
+            "fr": "A S H A … S P A R K L E"
+          }
+        },
+        {
+          "id": "img-asha-sp-05",
+          "path": "/work/asha-fidelis/06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "A S H A … S P A R K L E",
+            "fr": "A S H A … S P A R K L E"
+          }
+        },
+        {
+          "id": "img-asha-sp-06",
+          "path": "/work/asha-fidelis/07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "A S H A … S P A R K L E",
+            "fr": "A S H A … S P A R K L E"
+          }
+        },
+        {
+          "id": "img-asha-sp-07",
+          "path": "/work/asha-fidelis/08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "A S H A … S P A R K L E",
+            "fr": "A S H A … S P A R K L E"
           }
         }
       ],
@@ -2194,6 +2244,46 @@
             "en": "She found her Jewel",
             "fr": "She found her Jewel"
           }
+        },
+        {
+          "id": "img-jewel-b-03",
+          "path": "/work/fitgirlfreddy/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "She found her Jewel",
+            "fr": "She found her Jewel"
+          }
+        },
+        {
+          "id": "img-jewel-b-04",
+          "path": "/work/fitgirlfreddy/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "She found her Jewel",
+            "fr": "She found her Jewel"
+          }
+        },
+        {
+          "id": "img-jewel-b-05",
+          "path": "/work/fitgirlfreddy/06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "She found her Jewel",
+            "fr": "She found her Jewel"
+          }
+        },
+        {
+          "id": "img-jewel-b-06",
+          "path": "/work/fitgirlfreddy/07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "She found her Jewel",
+            "fr": "She found her Jewel"
+          }
         }
       ],
       "credits": [
@@ -2206,6 +2296,643 @@
           "name": "Adopolra",
           "url": "",
           "sort": 0
+        }
+      ]
+    },
+    {
+      "id": "look-akinyemi-gem",
+      "slug": "he-found-his-gem",
+      "coupleId": "couple-gr8tful",
+      "category": "traditional",
+      "city": "",
+      "year": null,
+      "featured": false,
+      "published": true,
+      "sort": 9,
+      "title": {
+        "en": "He found his gem in Cameroon",
+        "fr": "He found his gem in Cameroon"
+      },
+      "story": {
+        "en": "He found his gem in Cameroon. Bride: @gr8tful_a. Couple styling and creative direction by AYAMSSTYLES.",
+        "fr": "He found his gem in Cameroon. Mariée : @gr8tful_a. Stylisme du couple et direction créative par AYAMSSTYLES."
+      },
+      "images": [
+        {
+          "id": "img-gem-00",
+          "path": "/work/akinyemi-gem/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "He found his gem in Cameroon",
+            "fr": "He found his gem in Cameroon"
+          }
+        },
+        {
+          "id": "img-gem-01",
+          "path": "/work/akinyemi-gem/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "He found his gem in Cameroon",
+            "fr": "He found his gem in Cameroon"
+          }
+        },
+        {
+          "id": "img-gem-02",
+          "path": "/work/akinyemi-gem/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "He found his gem in Cameroon",
+            "fr": "He found his gem in Cameroon"
+          }
+        },
+        {
+          "id": "img-gem-03",
+          "path": "/work/akinyemi-gem/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "He found his gem in Cameroon",
+            "fr": "He found his gem in Cameroon"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-gem-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-gem-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Temmykiaz Events",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-gem-bride",
+          "role": {
+            "en": "Bride's outfit",
+            "fr": "Tenue de la mariée"
+          },
+          "name": "Rare by Angel",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-gem-groom",
+          "role": {
+            "en": "Groom's outfit",
+            "fr": "Tenue du marié"
+          },
+          "name": "Deluxe Clothiers",
+          "url": "",
+          "sort": 3
+        }
+      ]
+    },
+    {
+      "id": "look-akinyemi-gaze",
+      "slug": "oko-iyawo",
+      "coupleId": "couple-gr8tful",
+      "category": "traditional",
+      "city": "",
+      "year": null,
+      "featured": false,
+      "published": true,
+      "sort": 10,
+      "title": {
+        "en": "Ọkọ rẹ̀ , Iyàwó rẹ̀",
+        "fr": "Ọkọ rẹ̀ , Iyàwó rẹ̀"
+      },
+      "story": {
+        "en": "Ọkọ rẹ̀ , Iyàwó rẹ̀. Bride: @gr8tful_a.",
+        "fr": "Ọkọ rẹ̀ , Iyàwó rẹ̀. Mariée : @gr8tful_a."
+      },
+      "images": [
+        {
+          "id": "img-gaze-00",
+          "path": "/work/akinyemi-gaze/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "Ọkọ rẹ̀ , Iyàwó rẹ̀",
+            "fr": "Ọkọ rẹ̀ , Iyàwó rẹ̀"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-gaze-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-gaze-bride",
+          "role": {
+            "en": "Bride's iro and buba",
+            "fr": "Iro et buba de la mariée"
+          },
+          "name": "House of Voche",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-gaze-groom",
+          "role": {
+            "en": "Groom's outfit",
+            "fr": "Tenue du marié"
+          },
+          "name": "Deluxe Clothiers",
+          "url": "",
+          "sort": 2
+        }
+      ]
+    },
+    {
+      "id": "look-nduma-intro",
+      "slug": "bride-of-the-month",
+      "coupleId": "couple-nduma",
+      "category": "reception",
+      "city": "",
+      "year": null,
+      "featured": false,
+      "published": true,
+      "sort": 6,
+      "title": {
+        "en": "Introducing our Bride of the Month",
+        "fr": "Introducing our Bride of the Month"
+      },
+      "story": {
+        "en": "Introducing our Bride of the Month, @chelsyakoro. Chelsy, now Dr. Mrs. Nduma. For Dr. & Dr. Mrs. Nduma, five looks for the traditional ceremony.",
+        "fr": "Introducing our Bride of the Month, @chelsyakoro. Chelsy, maintenant Dr. Mrs. Nduma. Pour Dr. & Dr. Mrs. Nduma, cinq tenues pour la cérémonie traditionnelle."
+      },
+      "images": [
+        {
+          "id": "img-nduma-00",
+          "path": "/work/nduma/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "Dr. & Dr. Mrs. Nduma",
+            "fr": "Dr. & Dr. Mrs. Nduma"
+          }
+        },
+        {
+          "id": "img-nduma-01",
+          "path": "/work/nduma/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "Dr. & Dr. Mrs. Nduma",
+            "fr": "Dr. & Dr. Mrs. Nduma"
+          }
+        },
+        {
+          "id": "img-nduma-02",
+          "path": "/work/nduma/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "Dr. & Dr. Mrs. Nduma",
+            "fr": "Dr. & Dr. Mrs. Nduma"
+          }
+        },
+        {
+          "id": "img-nduma-03",
+          "path": "/work/nduma/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Dr. & Dr. Mrs. Nduma",
+            "fr": "Dr. & Dr. Mrs. Nduma"
+          }
+        },
+        {
+          "id": "img-nduma-04",
+          "path": "/work/nduma/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Dr. & Dr. Mrs. Nduma",
+            "fr": "Dr. & Dr. Mrs. Nduma"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-nduma-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Baloflicks",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-nduma-plan",
+          "role": {
+            "en": "Wedding coordinator",
+            "fr": "Coordination"
+          },
+          "name": "Asheris Events",
+          "url": "",
+          "sort": 1
+        }
+      ]
+    },
+    {
+      "id": "look-nduma-velvet",
+      "slug": "velvetier",
+      "coupleId": "couple-nduma",
+      "category": "reception",
+      "city": "",
+      "year": null,
+      "featured": false,
+      "published": true,
+      "sort": 7,
+      "title": {
+        "en": "LOOK 4: V E L V E T I E R",
+        "fr": "LOOK 4: V E L V E T I E R"
+      },
+      "story": {
+        "en": "LOOK 4: V E L V E T I E R. Bride: @chelsyakoro.",
+        "fr": "LOOK 4: V E L V E T I E R. Mariée : @chelsyakoro."
+      },
+      "images": [
+        {
+          "id": "img-velvet-00",
+          "path": "/work/nduma-velvetier/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "LOOK 4: V E L V E T I E R",
+            "fr": "LOOK 4: V E L V E T I E R"
+          }
+        },
+        {
+          "id": "img-velvet-01",
+          "path": "/work/nduma-velvetier/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "LOOK 4: V E L V E T I E R",
+            "fr": "LOOK 4: V E L V E T I E R"
+          }
+        },
+        {
+          "id": "img-velvet-02",
+          "path": "/work/nduma-velvetier/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "LOOK 4: V E L V E T I E R",
+            "fr": "LOOK 4: V E L V E T I E R"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-velvet-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Baloflicks",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-velvet-plan",
+          "role": {
+            "en": "Wedding coordinator",
+            "fr": "Coordination"
+          },
+          "name": "Asheris Events",
+          "url": "",
+          "sort": 1
+        }
+      ]
+    },
+    {
+      "id": "look-taminlove",
+      "slug": "the-melody",
+      "coupleId": "couple-taminlove",
+      "category": "reception",
+      "city": "",
+      "year": null,
+      "featured": false,
+      "published": true,
+      "sort": 8,
+      "title": {
+        "en": "The melody.",
+        "fr": "The melody."
+      },
+      "story": {
+        "en": "TamInLove. The melody. Bride: @indira.officiel.",
+        "fr": "TamInLove. The melody. Mariée : @indira.officiel."
+      },
+      "images": [
+        {
+          "id": "img-melody-00",
+          "path": "/work/taminlove/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "The melody",
+            "fr": "The melody"
+          }
+        },
+        {
+          "id": "img-melody-01",
+          "path": "/work/taminlove/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "The melody",
+            "fr": "The melody"
+          }
+        }
+      ],
+      "credits": []
+    },
+    {
+      "id": "look-lehna-gold",
+      "slug": "kidze-24k-gold",
+      "coupleId": "couple-lehna-bk",
+      "category": "reception",
+      "city": "",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 9,
+      "title": {
+        "en": "Mr and Mrs Kidze in 24k Gold",
+        "fr": "Mr and Mrs Kidze in 24k Gold"
+      },
+      "story": {
+        "en": "Mr and Mrs Kidze in 24k Gold. 24 karat gold for the reception.",
+        "fr": "Mr and Mrs Kidze in 24k Gold. 24 carats d'or pour la réception."
+      },
+      "images": [
+        {
+          "id": "img-gold-00",
+          "path": "/work/lehna-gold/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-01",
+          "path": "/work/lehna-gold/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-02",
+          "path": "/work/lehna-gold/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-03",
+          "path": "/work/lehna-gold/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-04",
+          "path": "/work/lehna-gold/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-05",
+          "path": "/work/lehna-gold/06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-06",
+          "path": "/work/lehna-gold/07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-07",
+          "path": "/work/lehna-gold/08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-08",
+          "path": "/work/lehna-gold/09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-09",
+          "path": "/work/lehna-gold/10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-10",
+          "path": "/work/lehna-gold/11.jpg",
+          "kind": "finished",
+          "sort": 10,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-11",
+          "path": "/work/lehna-gold/12.jpg",
+          "kind": "finished",
+          "sort": 11,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-12",
+          "path": "/work/lehna-gold/13.jpg",
+          "kind": "finished",
+          "sort": 12,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-13",
+          "path": "/work/lehna-gold/14.jpg",
+          "kind": "finished",
+          "sort": 13,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-14",
+          "path": "/work/lehna-gold/15.jpg",
+          "kind": "finished",
+          "sort": 14,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-15",
+          "path": "/work/lehna-gold/16.jpg",
+          "kind": "finished",
+          "sort": 15,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-16",
+          "path": "/work/lehna-gold/17.jpg",
+          "kind": "finished",
+          "sort": 16,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-17",
+          "path": "/work/lehna-gold/18.jpg",
+          "kind": "finished",
+          "sort": 17,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        },
+        {
+          "id": "img-gold-18",
+          "path": "/work/lehna-gold/19.jpg",
+          "kind": "finished",
+          "sort": 18,
+          "alt": {
+            "en": "Mr and Mrs Kidze in 24k Gold",
+            "fr": "Mr and Mrs Kidze in 24k Gold"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-gold-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Bedge Pictures",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-gold-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Planned by Fia",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-gold-dress",
+          "role": {
+            "en": "Bride's reception dress",
+            "fr": "Robe de réception"
+          },
+          "name": "Luxlubim",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-gold-groom",
+          "role": {
+            "en": "Groom's reception outfit",
+            "fr": "Tenue de réception du marié"
+          },
+          "name": "Don Morphy",
+          "url": "",
+          "sort": 3
+        },
+        {
+          "id": "cr-gold-venue",
+          "role": {
+            "en": "Venue",
+            "fr": "Lieu"
+          },
+          "name": "La Paris Estate",
+          "url": "",
+          "sort": 4
         }
       ]
     }
@@ -2621,6 +3348,26 @@
       "names": {
         "en": "She found her Jewel",
         "fr": "She found her Jewel"
+      }
+    },
+    {
+      "id": "couple-nduma",
+      "slug": "dr-and-dr-mrs-nduma",
+      "sort": 6,
+      "published": true,
+      "names": {
+        "en": "Dr. & Dr. Mrs. Nduma",
+        "fr": "Dr. & Dr. Mrs. Nduma"
+      }
+    },
+    {
+      "id": "couple-taminlove",
+      "slug": "taminlove",
+      "sort": 7,
+      "published": true,
+      "names": {
+        "en": "TamInLove",
+        "fr": "TamInLove"
       }
     }
   ]
