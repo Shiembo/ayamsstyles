@@ -622,6 +622,36 @@
             "en": "nothing without you",
             "fr": "nothing without you"
           }
+        },
+        {
+          "id": "img-lehna-detail-21",
+          "path": "/work/lehna-bk/detail-01.jpg",
+          "kind": "finished",
+          "sort": 21,
+          "alt": {
+            "en": "LBLockedIn The wedding",
+            "fr": "LBLockedIn The wedding"
+          }
+        },
+        {
+          "id": "img-lehna-detail-22",
+          "path": "/work/lehna-bk/detail-02.jpg",
+          "kind": "finished",
+          "sort": 22,
+          "alt": {
+            "en": "LBLockedIn The wedding",
+            "fr": "LBLockedIn The wedding"
+          }
+        },
+        {
+          "id": "img-lehna-detail-23",
+          "path": "/work/lehna-bk/detail-03.jpg",
+          "kind": "finished",
+          "sort": 23,
+          "alt": {
+            "en": "LBLockedIn The wedding",
+            "fr": "LBLockedIn The wedding"
+          }
         }
       ],
       "credits": [
@@ -2417,8 +2447,8 @@
         "fr": "Ọkọ rẹ̀ , Iyàwó rẹ̀"
       },
       "story": {
-        "en": "Ọkọ rẹ̀ , Iyàwó rẹ̀. Bride: @gr8tful_a.",
-        "fr": "Ọkọ rẹ̀ , Iyàwó rẹ̀. Mariée : @gr8tful_a."
+        "en": "Ọkọ rẹ̀ , Iyàwó rẹ̀. Bride: @gr8tful_a. Stepping into a lifetime of laughter together.",
+        "fr": "Ọkọ rẹ̀ , Iyàwó rẹ̀. Mariée : @gr8tful_a. Stepping into a lifetime of laughter together."
       },
       "images": [
         {
@@ -2429,6 +2459,46 @@
           "alt": {
             "en": "Ọkọ rẹ̀ , Iyàwó rẹ̀",
             "fr": "Ọkọ rẹ̀ , Iyàwó rẹ̀"
+          }
+        },
+        {
+          "id": "img-gaze-x-01",
+          "path": "/work/akinyemi-gaze/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "Stepping into a lifetime of laughter together",
+            "fr": "Stepping into a lifetime of laughter together"
+          }
+        },
+        {
+          "id": "img-gaze-x-02",
+          "path": "/work/akinyemi-gaze/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "Stepping into a lifetime of laughter together",
+            "fr": "Stepping into a lifetime of laughter together"
+          }
+        },
+        {
+          "id": "img-gaze-x-03",
+          "path": "/work/akinyemi-gaze/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Stepping into a lifetime of laughter together",
+            "fr": "Stepping into a lifetime of laughter together"
+          }
+        },
+        {
+          "id": "img-gaze-x-04",
+          "path": "/work/akinyemi-gaze/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Stepping into a lifetime of laughter together",
+            "fr": "Stepping into a lifetime of laughter together"
           }
         }
       ],
@@ -3903,6 +3973,219 @@
           "name": "Studio Madoch",
           "url": "",
           "sort": 1
+        }
+      ]
+    },
+    {
+      "id": "look-lehna-sa",
+      "slug": "south-african-love-affair",
+      "coupleId": "couple-lehna-bk",
+      "category": "couple",
+      "city": "Cape Town",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 10,
+      "title": {
+        "en": "A little South African love affair.",
+        "fr": "A little South African love affair."
+      },
+      "story": {
+        "en": "A little South African love affair. Cape Town is the backdrop. #LBLockedIn.",
+        "fr": "A little South African love affair. Le Cap est le décor. #LBLockedIn."
+      },
+      "images": [
+        {
+          "id": "img-sa-00",
+          "path": "/work/lehna-sa/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-01",
+          "path": "/work/lehna-sa/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-02",
+          "path": "/work/lehna-sa/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-03",
+          "path": "/work/lehna-sa/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-04",
+          "path": "/work/lehna-sa/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-05",
+          "path": "/work/lehna-sa/06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-06",
+          "path": "/work/lehna-sa/07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-07",
+          "path": "/work/lehna-sa/08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-08",
+          "path": "/work/lehna-sa/09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-09",
+          "path": "/work/lehna-sa/10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-10",
+          "path": "/work/lehna-sa/11.jpg",
+          "kind": "finished",
+          "sort": 10,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-11",
+          "path": "/work/lehna-sa/12.jpg",
+          "kind": "finished",
+          "sort": 11,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-12",
+          "path": "/work/lehna-sa/13.jpg",
+          "kind": "finished",
+          "sort": 12,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-13",
+          "path": "/work/lehna-sa/14.jpg",
+          "kind": "finished",
+          "sort": 13,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-14",
+          "path": "/work/lehna-sa/15.jpg",
+          "kind": "finished",
+          "sort": 14,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        },
+        {
+          "id": "img-sa-15",
+          "path": "/work/lehna-sa/16.jpg",
+          "kind": "finished",
+          "sort": 15,
+          "alt": {
+            "en": "A little South African love affair",
+            "fr": "A little South African love affair"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-sa-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Bedge Pictures",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-sa-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Planned by Fia",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-sa-outfit",
+          "role": {
+            "en": "Bride's outfit",
+            "fr": "Tenue de la mariée"
+          },
+          "name": "House of Dova",
+          "url": "",
+          "sort": 2
         }
       ]
     }
