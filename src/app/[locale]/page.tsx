@@ -64,21 +64,23 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       <section className="bg-hero text-hero-fg">
         <div className="mx-auto grid max-w-6xl md:min-h-[calc(100svh-4rem)] md:grid-cols-[1.05fr_0.95fr]">
           <div className="order-1 flex flex-col justify-between px-5 py-8 md:px-8 md:py-10">
-            <div className="arrive">
-              <p className="text-[0.68rem] uppercase tracking-[0.28em] text-gold">{text(store.story.locations, locale)}</p>
+            <div className="arrive flex items-start justify-between gap-4 md:block">
+              <p className="max-w-[12rem] text-[0.68rem] uppercase tracking-[0.28em] text-gold md:max-w-none">
+                {text(store.story.locations, locale)}
+              </p>
               {store.settings.instagramUrl ? (
                 <a
                   href={store.settings.instagramUrl}
                   target="_blank"
                   rel="noreferrer"
-                  className="mt-4 inline-flex items-center gap-2 border border-gold/50 px-3 py-2 text-[0.72rem] uppercase tracking-[0.22em] text-gold"
+                  className="relative z-10 inline-flex shrink-0 items-center gap-2 border border-gold/50 px-3 py-2 text-[0.72rem] uppercase tracking-[0.22em] text-gold md:mt-4"
                 >
                   <InstagramIcon className="h-4 w-4" />
                   Instagram
                 </a>
               ) : null}
             </div>
-            <h1 className="type-mast">
+            <h1 className="type-mast mt-8 md:mt-0">
               AYAMS
               <br />
               STYLES
