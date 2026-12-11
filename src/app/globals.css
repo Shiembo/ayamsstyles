@@ -368,26 +368,6 @@ body {
 }
 }
 
-@keyframes maker-drift {
-  from {
-    transform: translate3d(0, 0, 0);
-  }
-  to {
-    transform: translate3d(-50%, 0, 0);
-  }
-}
-
-.maker-track {
-  animation: maker-drift 95s linear infinite;
-  animation-duration: 95s !important;
-  animation-iteration-count: infinite !important;
-  will-change: transform;
-}
-
-.maker-track.maker-held {
-  animation: none !important;
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

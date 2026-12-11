@@ -1,61 +1,55 @@
 "use client";
 
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 
 type Person = { name: string; url: string };
-
-const LOOP_SECONDS = 95;
 
 export function MakerMarquee({ label, people }: { label: string; people: Person[] }) {
   const viewport = useRef<HTMLDivElement>(null);
   const track = useRef<HTMLUListElement>(null);
   const offset = useRef(0);
+  const paused = useRef(false);
   const dragged = useRef(false);
   const pointer = useRef({ active: false, x: 0 });
   const idle = useRef<number | null>(null);
 
-  function halfWidth() {
-    return (track.current?.scrollWidth || 0) / 2;
-  }
-
-  function readOffset() {
+  function place(next: number) {
     const el = track.current;
-    const half = halfWidth();
-    if (!el || half <= 0) return offset.current;
-    const matrix = new DOMMatrix(getComputedStyle(el).transform);
-    return ((-matrix.m41 % half) + half) % half;
-  }
-
-  function hold() {
-    const el = track.current;
-    if (!el || el.classList.contains("maker-held")) return;
-    const x = readOffset();
-    offset.current = x;
-    el.classList.add("maker-held");
-    el.style.transform = `translate3d(${-x}px,0,0)`;
-  }
-
-  function slide(next: number) {
-    const el = track.current;
-    const half = halfWidth();
-    if (!el || half <= 0) return;
+    if (!el) return;
+    const half = el.scrollWidth / 2;
+    if (half <= 0) return;
     const wrapped = ((next % half) + half) % half;
     offset.current = wrapped;
     el.style.transform = `translate3d(${-wrapped}px,0,0)`;
   }
 
+  function pause() {
+    paused.current = true;
+    if (idle.current) window.clearTimeout(idle.current);
+  }
+
   function resume() {
     if (idle.current) window.clearTimeout(idle.current);
     idle.current = window.setTimeout(() => {
-      const el = track.current;
-      const half = halfWidth();
-      if (!el || half <= 0) return;
-      const progress = offset.current / half;
-      el.style.transform = "";
-      el.style.animationDelay = `${-progress * LOOP_SECONDS}s`;
-      el.classList.remove("maker-held");
-    }, 900);
+      paused.current = false;
+    }, 700);
   }
+
+  useEffect(() => {
+    let frame = 0;
+    let last = performance.now();
+    const tick = (now: number) => {
+      const dt = Math.min(34, now - last);
+      last = now;
+      if (!paused.current) place(offset.current + dt * 0.11);
+      frame = requestAnimationFrame(tick);
+    };
+    frame = requestAnimationFrame(tick);
+    return () => {
+      cancelAnimationFrame(frame);
+      if (idle.current) window.clearTimeout(idle.current);
+    };
+  }, [people.length]);
 
   if (!people.length) return null;
   const row = [...people, ...people];
@@ -66,10 +60,10 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
         <p className="shrink-0 text-[0.68rem] uppercase tracking-[0.22em] text-muted">{label}</p>
         <div
           ref={viewport}
-          className="w-full min-w-0 overflow-hidden md:flex-1"
+          className="relative w-full min-w-0 overflow-hidden md:flex-1"
           style={{
-            maskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
-            WebkitMaskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)",
+            maskImage: "linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)",
+            WebkitMaskImage: "linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent)",
             touchAction: "pan-y",
           }}
           onPointerDown={(event) => {
@@ -83,10 +77,10 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
             if (!dragged.current && Math.abs(dx) < 8) return;
             if (!dragged.current) {
               dragged.current = true;
-              hold();
+              pause();
               event.currentTarget.setPointerCapture(event.pointerId);
             }
-            slide(offset.current - dx);
+            place(offset.current - dx);
             pointer.current.x = event.clientX;
           }}
           onPointerUp={() => {
@@ -100,8 +94,8 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
           onWheel={(event) => {
             event.preventDefault();
             const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
-            if (!track.current?.classList.contains("maker-held")) hold();
-            slide(offset.current + delta);
+            pause();
+            place(offset.current + delta);
             resume();
           }}
           onClickCapture={(event) => {
@@ -111,15 +105,22 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
             dragged.current = false;
           }}
         >
-          <ul ref={track} className="maker-track flex w-max items-center py-1">
+          <ul ref={track} className="flex w-max items-center py-1">
             {row.map((person, index) => (
               <li key={`${person.name}-${index}`} className="flex items-center">
                 {person.url ? (
-                  <a href={person.url} target="_blank" rel="noreferrer" className="whitespace-nowrap px-4 font-serif text-[1.05rem] leading-none tracking-wide text-fg hover:text-accent md:px-5 md:text-[1.15rem]">
+                  <a
+                    href={person.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="whitespace-nowrap px-4 font-serif text-[1.05rem] leading-none tracking-wide text-fg hover:text-accent md:px-5 md:text-[1.15rem]"
+                  >
                     {person.name}
                   </a>
                 ) : (
-                  <span className="whitespace-nowrap px-4 font-serif text-[1.05rem] leading-none tracking-wide md:px-5 md:text-[1.15rem]">{person.name}</span>
+                  <span className="whitespace-nowrap px-4 font-serif text-[1.05rem] leading-none tracking-wide md:px-5 md:text-[1.15rem]">
+                    {person.name}
+                  </span>
                 )}
                 <span className="h-1 w-1 shrink-0 rounded-full bg-gold" aria-hidden />
               </li>
