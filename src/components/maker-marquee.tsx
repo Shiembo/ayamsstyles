@@ -5,19 +5,22 @@ import { useEffect, useRef } from "react";
 type Person = { name: string; url: string };
 
 export function MakerMarquee({ label, people }: { label: string; people: Person[] }) {
-  const scroller = useRef<HTMLDivElement>(null);
+  const viewport = useRef<HTMLDivElement>(null);
+  const track = useRef<HTMLUListElement>(null);
+  const offset = useRef(0);
   const paused = useRef(false);
   const dragged = useRef(false);
   const pointer = useRef({ active: false, x: 0 });
   const idle = useRef<number | null>(null);
 
-  function wrap() {
-    const el = scroller.current;
+  function place(next: number) {
+    const el = track.current;
     if (!el) return;
     const half = el.scrollWidth / 2;
     if (half <= 0) return;
-    if (el.scrollLeft >= half) el.scrollLeft -= half;
-    else if (el.scrollLeft < 0) el.scrollLeft += half;
+    next = ((next % half) + half) % half;
+    offset.current = next;
+    el.style.transform = `translate3d(${-next}px,0,0)`;
   }
 
   function hold() {
@@ -29,31 +32,23 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
     if (idle.current) window.clearTimeout(idle.current);
     idle.current = window.setTimeout(() => {
       paused.current = false;
-    }, 1400);
+    }, 900);
   }
 
   useEffect(() => {
-    const el = scroller.current;
+    const el = viewport.current;
     if (!el) return;
     const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let frame = 0;
     const tick = () => {
-      if (!paused.current && !reduce && !pointer.current.active) {
-        el.scrollLeft += 0.55;
-        wrap();
-      }
+      if (!paused.current && !reduce && !pointer.current.active) place(offset.current + 0.55);
       frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
     const onWheel = (event: WheelEvent) => {
-      if (Math.abs(event.deltaX) > Math.abs(event.deltaY)) {
-        hold();
-        release();
-        return;
-      }
       event.preventDefault();
-      el.scrollLeft += event.deltaY;
-      wrap();
+      const delta = Math.abs(event.deltaX) > Math.abs(event.deltaY) ? event.deltaX : event.deltaY;
+      place(offset.current + delta);
       hold();
       release();
     };
@@ -73,9 +68,9 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
       <div className="mx-auto flex max-w-6xl flex-col gap-1 px-5 py-3 md:flex-row md:items-center md:gap-8 md:px-8 md:py-4">
         <p className="shrink-0 text-[0.68rem] uppercase tracking-[0.22em] text-muted">{label}</p>
         <div
-          ref={scroller}
-          className="min-w-0 flex-1 cursor-grab overflow-x-auto active:cursor-grabbing [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
-          style={{ maskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)", touchAction: "pan-x pan-y" }}
+          ref={viewport}
+          className="min-w-0 flex-1 cursor-grab overflow-hidden active:cursor-grabbing"
+          style={{ maskImage: "linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)", touchAction: "pan-y" }}
           onPointerDown={(event) => {
             if (event.pointerType === "mouse" && event.button !== 0) return;
             pointer.current = { active: true, x: event.clientX };
@@ -83,13 +78,15 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
             hold();
           }}
           onPointerMove={(event) => {
-            if (!pointer.current.active || !scroller.current) return;
+            if (!pointer.current.active) return;
             const dx = event.clientX - pointer.current.x;
-            if (Math.abs(dx) < 8) return;
-            dragged.current = true;
-            scroller.current.scrollLeft -= dx;
+            if (!dragged.current && Math.abs(dx) < 8) return;
+            if (!dragged.current) {
+              dragged.current = true;
+              event.currentTarget.setPointerCapture(event.pointerId);
+            }
+            place(offset.current - dx);
             pointer.current.x = event.clientX;
-            wrap();
           }}
           onPointerUp={() => {
             pointer.current.active = false;
@@ -106,7 +103,7 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
             dragged.current = false;
           }}
         >
-          <ul className="flex w-max items-center">
+          <ul ref={track} className="flex w-max items-center">
             {row.map((person, index) => (
               <li key={`${person.name}-${index}`} className="flex items-center">
                 {person.url ? (
