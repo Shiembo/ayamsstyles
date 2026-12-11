@@ -41,7 +41,7 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
     const tick = (now: number) => {
       const dt = Math.min(34, now - last);
       last = now;
-      if (!paused.current) place(offset.current + dt * 0.11);
+      if (!paused.current) place(offset.current + dt * 0.028);
       frame = requestAnimationFrame(tick);
     };
     frame = requestAnimationFrame(tick);
