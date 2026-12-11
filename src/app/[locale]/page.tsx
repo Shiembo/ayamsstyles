@@ -32,7 +32,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   const portfolio = await getTranslations("portfolio");
   const store = await getStore();
   const looks = publishedLooks(store.looks);
-  const folders = portfolioOf(store).slice(0, 4);
+  const folders = portfolioOf(store);
   const label = (category: Category) => portfolio(`categories.${category}`);
   const slides = looks.flatMap((look) => {
     const cover = coverOf(look);
@@ -62,8 +62,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
   return (
     <div>
       <section className="bg-hero text-hero-fg">
-        <div className="mx-auto grid min-h-[calc(100svh-4rem)] max-w-6xl md:grid-cols-[1.05fr_0.95fr]">
-          <div className="order-2 flex flex-col justify-between px-5 py-8 md:order-1 md:px-8 md:py-10">
+        <div className="mx-auto grid max-w-6xl md:min-h-[calc(100svh-4rem)] md:grid-cols-[1.05fr_0.95fr]">
+          <div className="order-1 flex flex-col justify-between px-5 py-8 md:px-8 md:py-10">
             <div className="arrive">
               <p className="text-[0.68rem] uppercase tracking-[0.28em] text-gold">{text(store.story.locations, locale)}</p>
               {store.settings.instagramUrl ? (
@@ -101,7 +101,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
             </div>
           </div>
           {slides.length ? (
-            <div className="relative order-1 min-h-[78vw] md:order-2 md:min-h-0">
+            <div className="relative order-2 min-h-[78vw] md:min-h-0">
               <div className="absolute inset-5 md:inset-y-10 md:inset-x-8">
                 <HeroReel slides={slides} />
               </div>
