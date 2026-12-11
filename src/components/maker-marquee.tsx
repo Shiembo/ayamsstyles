@@ -81,12 +81,12 @@ export function MakerMarquee({ label, people }: { label: string; people: Person[
             pointer.current = { active: true, x: event.clientX };
             dragged.current = false;
             hold();
-            event.currentTarget.setPointerCapture(event.pointerId);
           }}
           onPointerMove={(event) => {
             if (!pointer.current.active || !scroller.current) return;
             const dx = event.clientX - pointer.current.x;
-            if (Math.abs(dx) > 5) dragged.current = true;
+            if (Math.abs(dx) < 8) return;
+            dragged.current = true;
             scroller.current.scrollLeft -= dx;
             pointer.current.x = event.clientX;
             wrap();
