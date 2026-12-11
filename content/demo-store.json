@@ -7575,7 +7575,591 @@
       }
     }
   ],
-  "collaborators": [],
+  "collaborators": [
+    {
+      "id": "maker-a-g-fantasy",
+      "sort": 0,
+      "published": true,
+      "name": "A.G Fantasy",
+      "role": {
+        "en": "Bride's hair",
+        "fr": "Cheveux de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-adopolra",
+      "sort": 1,
+      "published": true,
+      "name": "Adopolra",
+      "role": {
+        "en": "Bride's outfit, Bride's dress",
+        "fr": "Tenue de la mariée, Robe de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-amina-muaddi",
+      "sort": 2,
+      "published": true,
+      "name": "Amina Muaddi",
+      "role": {
+        "en": "Shoes",
+        "fr": "Chaussures"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-amy-aghomi",
+      "sort": 3,
+      "published": true,
+      "name": "Amy Aghomi",
+      "role": {
+        "en": "Bride's outfit",
+        "fr": "Tenue de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-as-films",
+      "sort": 4,
+      "published": true,
+      "name": "AS Films",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-asheris-events",
+      "sort": 5,
+      "published": true,
+      "name": "Asheris Events",
+      "role": {
+        "en": "Wedding coordinator",
+        "fr": "Coordination"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-baloflicks",
+      "sort": 6,
+      "published": true,
+      "name": "Baloflicks",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-bedge-pictures",
+      "sort": 7,
+      "published": true,
+      "name": "Bedge Pictures",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-deji-and-kola",
+      "sort": 8,
+      "published": true,
+      "name": "Deji and Kola",
+      "role": {
+        "en": "Groom's suit",
+        "fr": "Costume du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-deluxe-clothiers",
+      "sort": 9,
+      "published": true,
+      "name": "Deluxe Clothiers",
+      "role": {
+        "en": "Groom's outfit",
+        "fr": "Tenue du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-djec-fashion",
+      "sort": 10,
+      "published": true,
+      "name": "Djec Fashion",
+      "role": {
+        "en": "Bride's atoghu, Bride's toghu, Bride's dress, Toghu dress, Designer, Dress",
+        "fr": "Atoghu de la mariée, Toghu de la mariée, Robe de la mariée, Robe toghu, Créateur, Robe"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-don-morphy",
+      "sort": 11,
+      "published": true,
+      "name": "Don Morphy",
+      "role": {
+        "en": "Groom's reception outfit",
+        "fr": "Tenue de réception du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-drille-photography",
+      "sort": 12,
+      "published": true,
+      "name": "Drille Photography",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-drille-weddings",
+      "sort": 13,
+      "published": true,
+      "name": "Drille Weddings",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-erhobak-studio",
+      "sort": 14,
+      "published": true,
+      "name": "Erhobak Studio",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-feyisayo-events",
+      "sort": 15,
+      "published": true,
+      "name": "Feyisayo Events",
+      "role": {
+        "en": "Planner",
+        "fr": "Organisation"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-fleur-le-cordeur",
+      "sort": 16,
+      "published": true,
+      "name": "Fleur le Cordeur",
+      "role": {
+        "en": "Florals",
+        "fr": "Fleurs"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-flizzy-crafts",
+      "sort": 17,
+      "published": true,
+      "name": "Flizzy Crafts",
+      "role": {
+        "en": "Bride's hat",
+        "fr": "Chapeau de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-glam12-events",
+      "sort": 18,
+      "published": true,
+      "name": "Glam12 Events",
+      "role": {
+        "en": "Planner",
+        "fr": "Organisation"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-grace-lumiere",
+      "sort": 19,
+      "published": true,
+      "name": "Grace Lumiere",
+      "role": {
+        "en": "Bride's outfit",
+        "fr": "Tenue de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-haiduong-anhthomay98",
+      "sort": 20,
+      "published": true,
+      "name": "haiduong_anhthomay98",
+      "role": {
+        "en": "Bride's dress",
+        "fr": "Robe de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-house-of-dova",
+      "sort": 21,
+      "published": true,
+      "name": "House of Dova",
+      "role": {
+        "en": "Bride's outfit, Bride's look",
+        "fr": "Tenue de la mariée, Look de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-house-of-voche",
+      "sort": 22,
+      "published": true,
+      "name": "House of Voche",
+      "role": {
+        "en": "Bride's iro and buba",
+        "fr": "Iro et buba de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-hrh-luxury",
+      "sort": 23,
+      "published": true,
+      "name": "HRH Luxury",
+      "role": {
+        "en": "Groom's agbada",
+        "fr": "Agbada du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-joysleek-fashion",
+      "sort": 24,
+      "published": true,
+      "name": "Joysleek Fashion",
+      "role": {
+        "en": "Designer",
+        "fr": "Créateur"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-kevin-cho",
+      "sort": 25,
+      "published": true,
+      "name": "Kevin Cho",
+      "role": {
+        "en": "Groom's outfit, Groom's atoghu, Groom's after party look, Groom's toghu",
+        "fr": "Tenue du marié, Atoghu du marié, Tenue d'after du marié, Toghu du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-la-paris-estate",
+      "sort": 26,
+      "published": true,
+      "name": "La Paris Estate",
+      "role": {
+        "en": "Venue",
+        "fr": "Lieu"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-ldm-clo",
+      "sort": 27,
+      "published": true,
+      "name": "LDM Clo",
+      "role": {
+        "en": "Groom's outfit, Groom's suit",
+        "fr": "Tenue du marié, Costume du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-looks-by-bettie",
+      "sort": 28,
+      "published": true,
+      "name": "Looks by Bettie",
+      "role": {
+        "en": "Bride's makeup",
+        "fr": "Maquillage de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-lucas-ugo-weddings",
+      "sort": 29,
+      "published": true,
+      "name": "Lucas Ugo Weddings",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-luxlubim",
+      "sort": 30,
+      "published": true,
+      "name": "Luxlubim",
+      "role": {
+        "en": "Bride's reception dress, Bride's after party look",
+        "fr": "Robe de réception de la mariée, Look d'after de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-mahaumes",
+      "sort": 31,
+      "published": true,
+      "name": "Mahaumes",
+      "role": {
+        "en": "Bride's dress",
+        "fr": "Robe de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-maison-nwosu",
+      "sort": 32,
+      "published": true,
+      "name": "Maison Nwosu",
+      "role": {
+        "en": "Groom's outfit",
+        "fr": "Tenue du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-maison-valentino",
+      "sort": 33,
+      "published": true,
+      "name": "Maison Valentino",
+      "role": {
+        "en": "Shoes",
+        "fr": "Chaussures"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-marvin-films",
+      "sort": 34,
+      "published": true,
+      "name": "Marvin Films",
+      "role": {
+        "en": "Videography",
+        "fr": "Vidéo"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-mazelle-bridal",
+      "sort": 35,
+      "published": true,
+      "name": "Mazelle Bridal",
+      "role": {
+        "en": "Bride's dress, Wedding dress",
+        "fr": "Robe de la mariée, Wedding dress"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-midegrey",
+      "sort": 36,
+      "published": true,
+      "name": "Midegrey",
+      "role": {
+        "en": "Bride's dress, Bride's robe, Bride's veil",
+        "fr": "Robe de la mariée, Peignoir de la mariée, Voile de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-moore-n-focus",
+      "sort": 37,
+      "published": true,
+      "name": "Moore N Focus",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-ololade-atelier",
+      "sort": 38,
+      "published": true,
+      "name": "Ololade Atelier",
+      "role": {
+        "en": "Bride's outfit",
+        "fr": "Tenue de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-oseyi-adams",
+      "sort": 39,
+      "published": true,
+      "name": "Oseyi Adams",
+      "role": {
+        "en": "Groom's suit",
+        "fr": "Costume du marié"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-planned-by-fia",
+      "sort": 40,
+      "published": true,
+      "name": "Planned by Fia",
+      "role": {
+        "en": "Wedding planner",
+        "fr": "Organisatrice du mariage"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-pretty-faces-by-gold",
+      "sort": 41,
+      "published": true,
+      "name": "Pretty Faces by Gold",
+      "role": {
+        "en": "Bride's makeup",
+        "fr": "Maquillage de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-prudential-atelier",
+      "sort": 42,
+      "published": true,
+      "name": "Prudential Atelier",
+      "role": {
+        "en": "Bride's outfit",
+        "fr": "Tenue de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-rare-by-angel",
+      "sort": 43,
+      "published": true,
+      "name": "Rare by Angel",
+      "role": {
+        "en": "Bride's outfit, Bridal robe",
+        "fr": "Tenue de la mariée, Peignoir de mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-robes-by-tinak-atelier",
+      "sort": 44,
+      "published": true,
+      "name": "Robes by Tinak Atelier",
+      "role": {
+        "en": "Bridesmaids",
+        "fr": "Demoiselles d'honneur"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-studio-madoch",
+      "sort": 45,
+      "published": true,
+      "name": "Studio Madoch",
+      "role": {
+        "en": "Suit",
+        "fr": "Costume"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-teeymex-studios",
+      "sort": 46,
+      "published": true,
+      "name": "Teeymex Studios",
+      "role": {
+        "en": "Photography",
+        "fr": "Photographie"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-temmykiaz-events",
+      "sort": 47,
+      "published": true,
+      "name": "Temmykiaz Events",
+      "role": {
+        "en": "Wedding planner, Planner",
+        "fr": "Organisatrice du mariage, Organisation"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-the-fan-atelier",
+      "sort": 48,
+      "published": true,
+      "name": "The Fan Atelier",
+      "role": {
+        "en": "Bridal fan",
+        "fr": "Éventail de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-the-moment",
+      "sort": 49,
+      "published": true,
+      "name": "The Moment",
+      "role": {
+        "en": "Photography, Videography",
+        "fr": "Photographie, Vidéo"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-versace",
+      "sort": 50,
+      "published": true,
+      "name": "Versace",
+      "role": {
+        "en": "Bride's shoes",
+        "fr": "Chaussures de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-victoria-ash-couture",
+      "sort": 51,
+      "published": true,
+      "name": "Victoria Ash Couture",
+      "role": {
+        "en": "Bride's outfit",
+        "fr": "Tenue de la mariée"
+      },
+      "url": ""
+    },
+    {
+      "id": "maker-wigs-by-luluu",
+      "sort": 52,
+      "published": true,
+      "name": "Wigs by Luluu",
+      "role": {
+        "en": "Hair",
+        "fr": "Cheveux"
+      },
+      "url": ""
+    }
+  ],
   "policies": [
     {
       "id": "pol-booking",
@@ -7774,5 +8358,17 @@
         "fr": "Mininalist African Luxury"
       }
     }
-  ]
+  ],
+  "illustrations": {
+    "published": true,
+    "eyebrow": {
+      "en": "From the page to the day",
+      "fr": "De la page au jour"
+    },
+    "body": {
+      "en": "AYAMSSTYLES designs and styles every outfit shown here. The drawing starts with her. She then licences that design to a designer or a house, and they make the garment from her illustration.",
+      "fr": "AYAMSSTYLES dessine et style chacune des tenues montrées ici. Le dessin commence avec elle. Elle accorde ensuite une licence sur ce dessin à un créateur ou à une maison, qui réalise le vêtement à partir de son illustration."
+    },
+    "images": []
+  }
 }

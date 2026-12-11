@@ -3,6 +3,7 @@ import path from "path";
 import { connection } from "next/server";
 import { createId, uniqueSlug } from "./ids";
 import { removeUpload, readFileStore, updateFileStore } from "./file-store";
+import { parseIllustrations } from "./parse";
 import { seed } from "./seed";
 import {
   isSupabaseConfigured,
@@ -16,6 +17,7 @@ import type {
   Enquiry,
   Localized,
   Look,
+  Illustrations,
   LookImage,
   PolicySection,
   ProcessStep,
@@ -238,6 +240,7 @@ async function readSupabaseStore(): Promise<Store> {
       about: loc(settingsRow.about_en, settingsRow.about_fr),
       policiesDraft: settingsRow.policies_draft,
     },
+    illustrations: parseIllustrations(settingsRow.illustrations ?? seed.illustrations),
     services: (servicesRes.data ?? []).map((item) => ({
       id: item.id,
       sort: item.sort,
@@ -778,6 +781,85 @@ export async function saveStory(story: Story) {
       policies_draft: story.policiesDraft,
     })
     .eq("id", 1);
+  if (error) throw error;
+}
+
+export async function saveIllustrations(illustrations: Illustrations) {
+  if (!requireDb()) {
+    await updateFileStore((store) => {
+      store.illustrations = illustrations;
+    });
+    return;
+  }
+  const { error } = await supabaseAdmin().from("site_settings").update({ illustrations }).eq("id", 1);
+  if (error) throw error;
+}
+
+export async function addIllustrationImages(files: { bytes: Buffer; type: string; name: string }[]) {
+  const created: Illustrations["images"] = [];
+  const db = requireDb();
+  const store = db ? null : await readFileStore();
+  let sort = store?.illustrations.images.length ?? 0;
+  if (db) {
+    const current = await db.from("site_settings").select("illustrations").eq("id", 1).single();
+    if (current.error) throw current.error;
+    sort = parseIllustrations(current.data.illustrations).images.length;
+  }
+
+  for (const file of files) {
+    const ext = allowedTypes[file.type];
+    if (!ext) throw new Error("Use a JPG, PNG, WEBP, or GIF image.");
+    if (file.bytes.length > 12 * 1024 * 1024) throw new Error("Each image must be under 12 MB.");
+    const id = createId();
+    let publicPath = "";
+    if (!db) {
+      const filename = `${id}.${ext}`;
+      const dir = path.join(process.cwd(), "public", "uploads");
+      await mkdir(dir, { recursive: true });
+      await writeFile(path.join(dir, filename), file.bytes);
+      publicPath = `/uploads/${filename}`;
+    } else {
+      const key = `illustrations/${id}.${ext}`;
+      const upload = await db.storage.from("looks").upload(key, file.bytes, { contentType: file.type, upsert: false });
+      if (upload.error) throw upload.error;
+      publicPath = db.storage.from("looks").getPublicUrl(key).data.publicUrl;
+    }
+    created.push({ id, path: publicPath, sort, alt: { en: "", fr: "" } });
+    sort += 1;
+  }
+
+  if (!db) {
+    await updateFileStore((current) => {
+      current.illustrations.images.push(...created);
+    });
+    return created;
+  }
+  const current = await db.from("site_settings").select("illustrations").eq("id", 1).single();
+  if (current.error) throw current.error;
+  const illustrations = parseIllustrations(current.data.illustrations);
+  illustrations.images.push(...created);
+  const { error } = await db.from("site_settings").update({ illustrations }).eq("id", 1);
+  if (error) throw error;
+  return created;
+}
+
+export async function removeIllustrationImage(imageId: string) {
+  if (!requireDb()) {
+    let publicPath = "";
+    await updateFileStore((store) => {
+      const image = store.illustrations.images.find((item) => item.id === imageId);
+      publicPath = image?.path ?? "";
+      store.illustrations.images = store.illustrations.images.filter((item) => item.id !== imageId);
+    });
+    if (publicPath) await removeUpload(publicPath);
+    return;
+  }
+  const db = supabaseAdmin();
+  const current = await db.from("site_settings").select("illustrations").eq("id", 1).single();
+  if (current.error) throw current.error;
+  const illustrations = parseIllustrations(current.data.illustrations);
+  illustrations.images = illustrations.images.filter((item) => item.id !== imageId);
+  const { error } = await db.from("site_settings").update({ illustrations }).eq("id", 1);
   if (error) throw error;
 }
 

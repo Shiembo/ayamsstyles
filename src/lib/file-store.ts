@@ -1,5 +1,6 @@
 import { mkdir, readFile, unlink, writeFile } from "fs/promises";
 import path from "path";
+import { parseIllustrations } from "./parse";
 import { seed } from "./seed";
 import type { Store } from "./types";
 
@@ -29,6 +30,7 @@ async function read(): Promise<Store> {
       showWhatsapp: Boolean(store.settings?.showWhatsapp),
       whatsappNumber: String(store.settings?.whatsappNumber ?? "").replace(/[^\d]/g, ""),
     };
+    store.illustrations = parseIllustrations(store.illustrations ?? seed.illustrations);
     store.couples = Array.isArray(store.couples) ? store.couples : [];
     store.looks = (store.looks ?? []).map((look) => ({ ...look, coupleId: look.coupleId ?? "" }));
     return store;
@@ -42,7 +44,9 @@ async function read(): Promise<Store> {
 async function starterStore(): Promise<Store> {
   try {
     const raw = await readFile(demoPath, "utf8");
-    return JSON.parse(raw) as Store;
+    const store = JSON.parse(raw) as Store;
+    store.illustrations = parseIllustrations(store.illustrations ?? seed.illustrations);
+    return store;
   } catch {
     return structuredClone(seed);
   }

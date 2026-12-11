@@ -33,8 +33,9 @@
   "admin": {
     "studio": "Studio",
     "overview": "Overview",
-    "portfolios": "Portfolios",
-    "weddings": "Weddings",
+    "portfolios": "Couples",
+    "weddings": "Looks",
+    "illustrations": "Illustrations",
     "services": "Services",
     "process": "Process",
     "story": "Story",

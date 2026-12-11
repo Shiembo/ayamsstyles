@@ -47,11 +47,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
       },
     ];
   });
-  const pair = looks.find((look) => {
-    const images = bySort(look.images);
-    return images.some((image) => image.kind === "sketch") && images.some((image) => image.kind === "finished");
-  });
-  const sketch = pair ? bySort(pair.images).find((image) => image.kind === "sketch") : undefined;
+  const drawings = bySort(store.illustrations.images);
   const services = bySort(store.services.filter((service) => service.published)).slice(0, 3);
   const steps = bySort(store.process);
   const quotes = bySort(store.quotes.filter((quote) => quote.published)).slice(0, 3);
@@ -134,27 +130,29 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         </section>
       ) : null}
 
-      <section className="border-t border-line">
-        <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
-          <p className="text-[0.68rem] uppercase tracking-[0.22em] text-muted">{t("fromPage")}</p>
-          <div className="mt-10 grid items-start gap-10 md:grid-cols-[0.8fr_1.2fr]">
-            {sketch ? (
-              // eslint-disable-next-line @next/next/no-img-element
-              <img
-                src={sketch.path}
-                alt={text(sketch.alt, locale) || t("fromPage")}
-                className="aspect-[4/5] w-full object-cover object-top"
-              />
+      {store.illustrations.published ? (
+        <section className="border-t border-line bg-hero text-hero-fg">
+          <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+            <p className="text-[0.68rem] uppercase tracking-[0.28em] text-gold">{text(store.illustrations.eyebrow, locale)}</p>
+            <p className="mt-8 max-w-none text-[clamp(1.9rem,4.4vw,3.4rem)] leading-[1.12]" style={{ fontFamily: "var(--font-serif), serif" }}>
+              {text(store.illustrations.body, locale)}
+            </p>
+            <Link href="/illustrations" className="mt-10 inline-block text-[0.68rem] uppercase tracking-[0.18em] text-gold">
+              {t("illustrationLink")}
+            </Link>
+            {drawings.length ? (
+              <ul className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {drawings.map((image) => (
+                  <li key={image.id}>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={image.path} alt={text(image.alt, locale) || text(store.illustrations.eyebrow, locale)} className="aspect-[4/5] w-full object-cover" />
+                  </li>
+                ))}
+              </ul>
             ) : null}
-            <div>
-              <p className="max-w-xl text-sm leading-7">{t("illustrationSnippet")}</p>
-              <Link href="/illustrations" className="mt-6 inline-block text-[0.68rem] uppercase tracking-[0.16em] text-accent">
-                {t("illustrationLink")}
-              </Link>
-            </div>
           </div>
-        </div>
-      </section>
+        </section>
+      ) : null}
 
       <section className="border-t border-line bg-surface">
         <div className="mx-auto max-w-6xl px-5 py-12 md:px-8 md:py-16">

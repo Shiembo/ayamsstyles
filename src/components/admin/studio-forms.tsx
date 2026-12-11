@@ -4,7 +4,7 @@ import { useState } from "react";
 import { FrenchFields, PairField } from "@/components/admin/pair-field";
 import { Notice, type NoticeState } from "@/components/notice";
 import { fillFrench, savedMessage } from "@/lib/fill-french";
-import type { Collaborator, Couple, PolicySection, ProcessStep, Question, Quote, Service, Settings, Story } from "@/lib/types";
+import type { Collaborator, Couple, Illustrations, PolicySection, ProcessStep, Question, Quote, Service, Settings, Story } from "@/lib/types";
 
 async function saveContent(body: unknown) {
   const filled = await fillFrench(body);
@@ -361,6 +361,101 @@ export function CouplesForm({ initial }: { initial: Couple[] }) {
         onSave={async () => {
           const result = await saveContent({ kind: "couples", items });
           setItems((result.value as { items: Couple[] }).items);
+          setNotice(result.notice);
+        }}
+      />
+    </div>
+  );
+}
+
+export function IllustrationsForm({ initial }: { initial: Illustrations }) {
+  const [section, setSection] = useState(initial);
+  const [notice, setNotice] = useState<NoticeState | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  async function upload(files: FileList | null) {
+    if (!files?.length) return;
+    setBusy(true);
+    const form = new FormData();
+    Array.from(files).forEach((file) => form.append("files", file));
+    const response = await fetch("/api/admin/illustrations/images", { method: "POST", body: form });
+    const payload = (await response.json().catch(() => null)) as { error?: string; images?: Illustrations["images"] } | null;
+    setBusy(false);
+    if (!response.ok || !payload?.images) {
+      setNotice({ tone: "error", text: payload?.error || "Could not add the drawing." });
+      return;
+    }
+    setSection((current) => ({ ...current, images: [...current.images, ...(payload.images ?? [])] }));
+    setNotice({ tone: "success", text: "Drawing added." });
+  }
+
+  async function removeImage(id: string) {
+    const response = await fetch(`/api/admin/illustrations/images/${id}`, { method: "DELETE" });
+    const payload = (await response.json().catch(() => null)) as { error?: string } | null;
+    if (!response.ok) {
+      setNotice({ tone: "error", text: payload?.error || "Could not remove the drawing." });
+      return;
+    }
+    setSection((current) => ({ ...current, images: current.images.filter((image) => image.id !== id) }));
+  }
+
+  return (
+    <div>
+      <Notice notice={notice} onClose={() => setNotice(null)} />
+      <label className="mb-6 flex items-center gap-2 text-sm">
+        <input
+          type="checkbox"
+          checked={section.published}
+          onChange={(event) => setSection({ ...section, published: event.target.checked })}
+        />
+        Show this section on the home page
+      </label>
+      <FrenchFields>
+        <PairField label="Small heading" value={section.eyebrow} onChange={(eyebrow) => setSection({ ...section, eyebrow })} />
+        <PairField label="The words" value={section.body} onChange={(body) => setSection({ ...section, body })} rows={6} />
+      <div className="mt-8 grid gap-4 sm:grid-cols-2">
+        {section.images.map((image) => (
+          <figure key={image.id} className="panel">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={image.path} alt={image.alt.en || "Illustration"} className="aspect-[4/5] w-full object-cover" />
+            <div className="mt-3">
+              <PairField
+                label="Caption"
+                value={image.alt}
+                onChange={(alt) =>
+                  setSection({
+                    ...section,
+                    images: section.images.map((item) => (item.id === image.id ? { ...item, alt } : item)),
+                  })
+                }
+              />
+            </div>
+            <button type="button" className="btn-line mt-3" onClick={() => removeImage(image.id)}>
+              Remove
+            </button>
+          </figure>
+        ))}
+      </div>
+      </FrenchFields>
+      <label className="btn mt-6 inline-block">
+        {busy ? "Adding" : "Add drawings"}
+        <input
+          type="file"
+          accept="image/jpeg,image/png,image/webp,image/gif"
+          multiple
+          className="sr-only"
+          disabled={busy}
+          onChange={(event) => {
+            void upload(event.target.files);
+            event.target.value = "";
+          }}
+        />
+      </label>
+      <Actions
+        onSave={async () => {
+          const result = await saveContent({ kind: "illustrations", illustrations: section });
+          const saved = (result.value as { illustrations?: Illustrations }).illustrations;
+          if (saved) setSection(saved);
           setNotice(result.notice);
         }}
       />

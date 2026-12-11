@@ -8,6 +8,7 @@ import {
   saveQuotes,
   saveServices,
   saveSettings,
+  saveIllustrations,
   saveStory,
 } from "@/lib/content";
 import { denyGuest, failure } from "@/lib/http";
@@ -20,6 +21,7 @@ import {
   parseQuotes,
   parseServices,
   parseSettings,
+  parseIllustrations,
   parseStory,
 } from "@/lib/parse";
 
@@ -27,7 +29,7 @@ export async function POST(request: Request) {
   const denied = await denyGuest();
   if (denied) return denied;
   try {
-    const body = (await request.json()) as { kind?: string; items?: unknown; story?: unknown; settings?: unknown; draft?: boolean };
+    const body = (await request.json()) as { kind?: string; items?: unknown; story?: unknown; settings?: unknown; illustrations?: unknown; draft?: boolean };
     switch (body.kind) {
       case "couples":
         await saveCouples(parseCouples(body.items));
@@ -52,6 +54,9 @@ export async function POST(request: Request) {
         break;
       case "story":
         await saveStory(parseStory(body.story));
+        break;
+      case "illustrations":
+        await saveIllustrations(parseIllustrations(body.illustrations));
         break;
       case "settings":
         await saveSettings(parseSettings(body.settings));

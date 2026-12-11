@@ -30,6 +30,18 @@ export const seed: Store = {
     },
     policiesDraft: true,
   },
+  illustrations: {
+    published: true,
+    eyebrow: {
+      en: "From the page to the day",
+      fr: "De la page au jour",
+    },
+    body: {
+      en: "AYAMSSTYLES designs and styles every outfit shown here. The drawing starts with her. She then licences that design to a designer or a house, and they make the garment from her illustration.",
+      fr: "AYAMSSTYLES dessine et style chacune des tenues montrées ici. Le dessin commence avec elle. Elle accorde ensuite une licence sur ce dessin à un créateur ou à une maison, qui réalise le vêtement à partir de son illustration.",
+    },
+    images: [],
+  },
   couples: [],
   looks: [],
   services: [

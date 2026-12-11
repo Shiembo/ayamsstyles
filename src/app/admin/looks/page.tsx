@@ -19,7 +19,10 @@ export default async function LooksPage() {
   return (
     <div>
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <h1 className="type-page">Looks</h1>
+        <div>
+          <h1 className="type-page">Looks</h1>
+          <p className="mt-2 max-w-xl text-sm leading-7 text-muted">A look is one outfit, such as the white wedding or the traditional dress. It lives inside a couple folder.</p>
+        </div>
         <Link href="/admin/looks/new" className="btn">
           New look
         </Link>

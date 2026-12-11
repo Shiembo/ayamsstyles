@@ -141,9 +141,24 @@ export type Story = {
   policiesDraft: boolean;
 };
 
+export type IllustrationImage = {
+  id: string;
+  path: string;
+  sort: number;
+  alt: Localized;
+};
+
+export type Illustrations = {
+  published: boolean;
+  eyebrow: Localized;
+  body: Localized;
+  images: IllustrationImage[];
+};
+
 export type Store = {
   settings: Settings;
   story: Story;
+  illustrations: Illustrations;
   couples: Couple[];
   looks: Look[];
   services: Service[];

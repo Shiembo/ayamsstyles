@@ -17,6 +17,7 @@ const links = [
   ["/admin/services", "services"],
   ["/admin/process", "process"],
   ["/admin/story", "story"],
+  ["/admin/illustrations", "illustrations"],
   ["/admin/questions", "questions"],
   ["/admin/policies", "policies"],
   ["/admin/quotes", "words"],

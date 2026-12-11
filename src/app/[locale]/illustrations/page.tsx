@@ -32,9 +32,19 @@ export default async function IllustrationsPage({ params }: { params: Promise<{ 
     <div>
       <PageIntro title={t("title")} lede={t("lede")} />
       <div className="mx-auto max-w-6xl px-5 md:px-8">
-        <div className="max-w-3xl">
-          <Prose value={t("body")} />
+        <div className="max-w-4xl">
+          <Prose value={text(store.illustrations.body, locale) || t("body")} />
         </div>
+        {store.illustrations.images.length ? (
+          <ul className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {bySort(store.illustrations.images).map((image) => (
+              <li key={image.id}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={image.path} alt={text(image.alt, locale) || t("title")} className="aspect-[4/5] w-full object-cover" />
+              </li>
+            ))}
+          </ul>
+        ) : null}
       </div>
       <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
         {looks.map((look) => {

@@ -1,4 +1,4 @@
-import { categories, type Category, type Collaborator, type Couple, type Credit, type Localized, type Look, type PolicySection, type ProcessStep, type Question, type Quote, type Service, type Settings, type Story } from "./types";
+import { categories, type Category, type Collaborator, type Couple, type Credit, type Illustrations, type Localized, type Look, type PolicySection, type ProcessStep, type Question, type Quote, type Service, type Settings, type Story } from "./types";
 
 function record(value: unknown) {
   return value && typeof value === "object" ? (value as Record<string, unknown>) : {};
@@ -163,6 +163,28 @@ export function parsePolicies(value: unknown): PolicySection[] {
       body: loc(section.body),
     };
   });
+}
+
+export function parseIllustrations(value: unknown): Illustrations {
+  const item = record(value);
+  const images = Array.isArray(item.images) ? item.images : [];
+  return {
+    published: item.published !== false,
+    eyebrow: loc(item.eyebrow, 160),
+    body: loc(item.body, 4000),
+    images: images
+      .map((image, index) => {
+        const row = record(image);
+        const path = str(row.path, 300);
+        return {
+          id: str(row.id, 80) || crypto.randomUUID(),
+          path,
+          sort: index,
+          alt: loc(row.alt, 180),
+        };
+      })
+      .filter((image) => image.path.startsWith("/")),
+  };
 }
 
 export function parseStory(value: unknown): Story {
