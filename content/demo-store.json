@@ -7577,294 +7577,965 @@
   ],
   "collaborators": [
     {
-      "id": "maker-a-g-fantasy",
+      "id": "maker-a-daniels",
       "sort": 0,
+      "published": true,
+      "name": "_a_daniels",
+      "role": {
+        "en": "video",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/_a_daniels/"
+    },
+    {
+      "id": "maker-lasosa",
+      "sort": 1,
+      "published": true,
+      "name": "_Lasosa",
+      "role": {
+        "en": "designer",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/_Lasosa/"
+    },
+    {
+      "id": "maker-a-g-fantasy",
+      "sort": 2,
       "published": true,
       "name": "A.G Fantasy",
       "role": {
         "en": "Bride's hair",
         "fr": "Cheveux de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/a.gfantasy/"
+    },
+    {
+      "id": "maker-abbeymattheworks",
+      "sort": 3,
+      "published": true,
+      "name": "Abbeymattheworks",
+      "role": {
+        "en": "hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/Abbeymattheworks/"
+    },
+    {
+      "id": "maker-accessorize-by-rea",
+      "sort": 4,
+      "published": true,
+      "name": "accessorize_by_rea",
+      "role": {
+        "en": "Bride's jewellery",
+        "fr": "Bijoux"
+      },
+      "url": "https://www.instagram.com/accessorize_by_rea/"
+    },
+    {
+      "id": "maker-adefunkeee",
+      "sort": 5,
+      "published": true,
+      "name": "adefunkeee",
+      "role": {
+        "en": "Bride's Hair, Bride's Hairstylist, Hair, hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/adefunkeee/"
     },
     {
       "id": "maker-adopolra",
-      "sort": 1,
+      "sort": 6,
       "published": true,
       "name": "Adopolra",
       "role": {
         "en": "Bride's outfit, Bride's dress",
         "fr": "Tenue de la mariée, Robe de la mariée"
       },
+      "url": "https://www.instagram.com/adopolra_/"
+    },
+    {
+      "id": "maker-aje",
+      "sort": 7,
+      "published": true,
+      "name": "Aje",
+      "role": {
+        "en": "Winery Outfit",
+        "fr": "Création"
+      },
       "url": ""
     },
     {
+      "id": "maker-ak-event-decor",
+      "sort": 8,
+      "published": true,
+      "name": "ak_event_decor",
+      "role": {
+        "en": "Decor",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/ak_event_decor/"
+    },
+    {
+      "id": "maker-alicemccrown",
+      "sort": 9,
+      "published": true,
+      "name": "alicemccrown",
+      "role": {
+        "en": "Bridesmaid's Robes",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/alicemccrown/"
+    },
+    {
+      "id": "maker-allure-by-betsy",
+      "sort": 10,
+      "published": true,
+      "name": "allure_by_betsy",
+      "role": {
+        "en": "Hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/allure_by_betsy/"
+    },
+    {
       "id": "maker-amina-muaddi",
-      "sort": 2,
+      "sort": 11,
       "published": true,
       "name": "Amina Muaddi",
       "role": {
         "en": "Shoes",
         "fr": "Chaussures"
       },
-      "url": ""
+      "url": "https://www.instagram.com/aminamuaddi/"
+    },
+    {
+      "id": "maker-aminahjillil",
+      "sort": 12,
+      "published": true,
+      "name": "aminahjillil",
+      "role": {
+        "en": "Bride's shoes",
+        "fr": "Chaussures"
+      },
+      "url": "https://www.instagram.com/aminahjillil/"
     },
     {
       "id": "maker-amy-aghomi",
-      "sort": 3,
+      "sort": 13,
       "published": true,
       "name": "Amy Aghomi",
       "role": {
         "en": "Bride's outfit",
         "fr": "Tenue de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/amyaghomi/"
+    },
+    {
+      "id": "maker-anitaferreiradesigns",
+      "sort": 14,
+      "published": true,
+      "name": "anitaferreiradesigns",
+      "role": {
+        "en": "Isicholo Hat & Staff",
+        "fr": "Isicholo Hat & Staff"
+      },
+      "url": "https://www.instagram.com/anitaferreiradesigns/"
+    },
+    {
+      "id": "maker-anjola-gele",
+      "sort": 15,
+      "published": true,
+      "name": "anjola_gele",
+      "role": {
+        "en": "Bride's Gele artist, Gele Artist, hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/anjola_gele/"
+    },
+    {
+      "id": "maker-anncranberry",
+      "sort": 16,
+      "published": true,
+      "name": "AnnCranberry",
+      "role": {
+        "en": "designer",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/anncranberry/"
+    },
+    {
+      "id": "maker-aquazzura",
+      "sort": 17,
+      "published": true,
+      "name": "aquazzura",
+      "role": {
+        "en": "Bride's shoes, shoes",
+        "fr": "Chaussures"
+      },
+      "url": "https://www.instagram.com/aquazzura/"
+    },
+    {
+      "id": "maker-arcblooming",
+      "sort": 18,
+      "published": true,
+      "name": "arcblooming",
+      "role": {
+        "en": "Decor",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/arcblooming/"
+    },
+    {
+      "id": "maker-archivedbyatt",
+      "sort": 19,
+      "published": true,
+      "name": "archivedbyatt",
+      "role": {
+        "en": "Content",
+        "fr": "Contenu"
+      },
+      "url": "https://www.instagram.com/archivedbyatt/"
+    },
+    {
+      "id": "maker-ariyike-mua",
+      "sort": 20,
+      "published": true,
+      "name": "ariyike_mua",
+      "role": {
+        "en": "Bride's Makeup, Bride's MUA, Mua",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/ariyike_mua/"
     },
     {
       "id": "maker-as-films",
-      "sort": 4,
+      "sort": 21,
       "published": true,
       "name": "AS Films",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/asfilms.co/"
     },
     {
       "id": "maker-asheris-events",
-      "sort": 5,
+      "sort": 22,
       "published": true,
       "name": "Asheris Events",
       "role": {
         "en": "Wedding coordinator",
         "fr": "Coordination"
       },
-      "url": ""
+      "url": "https://www.instagram.com/asheriseventslux/"
+    },
+    {
+      "id": "maker-ashfordbysadiq",
+      "sort": 23,
+      "published": true,
+      "name": "ashfordbysadiq",
+      "role": {
+        "en": "Bridesmaids Dress",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/ashfordbysadiq/"
+    },
+    {
+      "id": "maker-aso-ng",
+      "sort": 24,
+      "published": true,
+      "name": "aso.ng_",
+      "role": {
+        "en": "Bridemaids dresses",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/aso.ng_/"
+    },
+    {
+      "id": "maker-ayamo-oben",
+      "sort": 25,
+      "published": true,
+      "name": "ayamo_oben",
+      "role": {
+        "en": "Bride's Stylist, stylist",
+        "fr": "Stylisme"
+      },
+      "url": "https://www.instagram.com/ayamo_oben/"
+    },
+    {
+      "id": "maker-ayo-makinwa",
+      "sort": 26,
+      "published": true,
+      "name": "ayo.makinwa",
+      "role": {
+        "en": "photographer",
+        "fr": "Photographie"
+      },
+      "url": "https://www.instagram.com/ayo.makinwa/"
+    },
+    {
+      "id": "maker-azaleawang",
+      "sort": 27,
+      "published": true,
+      "name": "azaleawang",
+      "role": {
+        "en": "Bride's shoes, shoes",
+        "fr": "Chaussures"
+      },
+      "url": "https://www.instagram.com/azaleawang/"
     },
     {
       "id": "maker-baloflicks",
-      "sort": 6,
+      "sort": 28,
       "published": true,
       "name": "Baloflicks",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/baloflicks/"
+    },
+    {
+      "id": "maker-bar-at-law",
+      "sort": 29,
+      "published": true,
+      "name": "bar_at_law",
+      "role": {
+        "en": "Photographer, Photography, Videographer, Videography",
+        "fr": "Photographie"
+      },
+      "url": "https://www.instagram.com/bar_at_law/"
+    },
+    {
+      "id": "maker-bar-at-law-events",
+      "sort": 30,
+      "published": true,
+      "name": "bar_at_law_events",
+      "role": {
+        "en": "Production | Lighting|Drapery|florist|gallery Display|Special Effects",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/bar_at_law_events/"
+    },
+    {
+      "id": "maker-beadsbyhayolar",
+      "sort": 31,
+      "published": true,
+      "name": "beadsbyhayolar",
+      "role": {
+        "en": "jewellery",
+        "fr": "Bijoux"
+      },
+      "url": "https://www.instagram.com/beadsbyhayolar/"
+    },
+    {
+      "id": "maker-beatbyene",
+      "sort": 32,
+      "published": true,
+      "name": "beatbyene",
+      "role": {
+        "en": "Bride's MUA, makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/beatbyene/"
+    },
+    {
+      "id": "maker-beatsbyttc",
+      "sort": 33,
+      "published": true,
+      "name": "beatsbyttc",
+      "role": {
+        "en": "makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/beatsbyttc/"
     },
     {
       "id": "maker-bedge-pictures",
-      "sort": 7,
+      "sort": 34,
       "published": true,
       "name": "Bedge Pictures",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/bedgepictures/"
+    },
+    {
+      "id": "maker-blackarts237",
+      "sort": 35,
+      "published": true,
+      "name": "blackarts237",
+      "role": {
+        "en": "Bride's horsetail, Bridesmaid's horsetails, Horsetail, Horsetails, hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/blackarts237/"
+    },
+    {
+      "id": "maker-blissful-details",
+      "sort": 36,
+      "published": true,
+      "name": "blissful.details",
+      "role": {
+        "en": "bts, Content creators",
+        "fr": "Contenu"
+      },
+      "url": "https://www.instagram.com/blissful.details/"
+    },
+    {
+      "id": "maker-camakabespokepieces",
+      "sort": 37,
+      "published": true,
+      "name": "camakabespokepieces",
+      "role": {
+        "en": "decor",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/camakabespokepieces/"
+    },
+    {
+      "id": "maker-charleskeithofficial",
+      "sort": 38,
+      "published": true,
+      "name": "charleskeithofficial",
+      "role": {
+        "en": "shoes",
+        "fr": "Chaussures"
+      },
+      "url": "https://www.instagram.com/charleskeithofficial/"
+    },
+    {
+      "id": "maker-chic-elle-ng",
+      "sort": 39,
+      "published": true,
+      "name": "chic_elle.ng",
+      "role": {
+        "en": "Bride's handfan",
+        "fr": "Bride's handfan"
+      },
+      "url": "https://www.instagram.com/chic_elle.ng/"
+    },
+    {
+      "id": "maker-codyblanestudios",
+      "sort": 40,
+      "published": true,
+      "name": "codyblanestudios",
+      "role": {
+        "en": "Videographer",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/codyblanestudios/"
+    },
+    {
+      "id": "maker-crownedbynichi",
+      "sort": 41,
+      "published": true,
+      "name": "crownedbynichi",
+      "role": {
+        "en": "Bride's Hairstylist",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/crownedbynichi/"
+    },
+    {
+      "id": "maker-dashybrins",
+      "sort": 42,
+      "published": true,
+      "name": "dashybrins",
+      "role": {
+        "en": "Designer",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/dashybrins/"
     },
     {
       "id": "maker-deji-and-kola",
-      "sort": 8,
+      "sort": 43,
       "published": true,
       "name": "Deji and Kola",
       "role": {
         "en": "Groom's suit",
         "fr": "Costume du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/dejiandkola/"
     },
     {
       "id": "maker-deluxe-clothiers",
-      "sort": 9,
+      "sort": 44,
       "published": true,
       "name": "Deluxe Clothiers",
       "role": {
         "en": "Groom's outfit",
         "fr": "Tenue du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/deluxe_clothiers/"
+    },
+    {
+      "id": "maker-deluxelifestyleco",
+      "sort": 45,
+      "published": true,
+      "name": "deluxelifestyleco",
+      "role": {
+        "en": "Bridesmaids Makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/deluxelifestyleco/"
+    },
+    {
+      "id": "maker-destouched",
+      "sort": 46,
+      "published": true,
+      "name": "destouched",
+      "role": {
+        "en": "Bridesmaids' Makeup Artists",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/destouched/"
     },
     {
       "id": "maker-djec-fashion",
-      "sort": 10,
+      "sort": 47,
       "published": true,
       "name": "Djec Fashion",
       "role": {
         "en": "Bride's atoghu, Bride's toghu, Bride's dress, Toghu dress, Designer, Dress",
         "fr": "Atoghu de la mariée, Toghu de la mariée, Robe de la mariée, Robe toghu, Créateur, Robe"
       },
-      "url": ""
+      "url": "https://www.instagram.com/djec_fashion/"
     },
     {
       "id": "maker-don-morphy",
-      "sort": 11,
+      "sort": 48,
       "published": true,
       "name": "Don Morphy",
       "role": {
         "en": "Groom's reception outfit",
         "fr": "Tenue de réception du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/don_morphy/"
     },
     {
       "id": "maker-drille-photography",
-      "sort": 12,
+      "sort": 49,
       "published": true,
       "name": "Drille Photography",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/drillephotography/"
     },
     {
       "id": "maker-drille-weddings",
-      "sort": 13,
+      "sort": 50,
       "published": true,
       "name": "Drille Weddings",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/drille_weddings/"
+    },
+    {
+      "id": "maker-durrode",
+      "sort": 51,
+      "published": true,
+      "name": "durrode",
+      "role": {
+        "en": "Content creator, Content creators",
+        "fr": "Contenu"
+      },
+      "url": "https://www.instagram.com/durrode/"
+    },
+    {
+      "id": "maker-edos-artistry",
+      "sort": 52,
+      "published": true,
+      "name": "edos_artistry",
+      "role": {
+        "en": "photographer",
+        "fr": "Photographie"
+      },
+      "url": "https://www.instagram.com/edos_artistry/"
+    },
+    {
+      "id": "maker-embah-k",
+      "sort": 53,
+      "published": true,
+      "name": "embah.k",
+      "role": {
+        "en": "Bridesmaids' Makeup Artists",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/embah.k/"
+    },
+    {
+      "id": "maker-eminence-mez",
+      "sort": 54,
+      "published": true,
+      "name": "eminence_mez",
+      "role": {
+        "en": "designer",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/eminence_mez/"
     },
     {
       "id": "maker-erhobak-studio",
-      "sort": 14,
+      "sort": 55,
       "published": true,
       "name": "Erhobak Studio",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/erhobak_studio/"
+    },
+    {
+      "id": "maker-evyra-ijang",
+      "sort": 56,
+      "published": true,
+      "name": "evyra_ijang",
+      "role": {
+        "en": "Bridesmaid's dresses, Bridesmaids' Toghu Dresses, designer",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/evyra_ijang/"
+    },
+    {
+      "id": "maker-fairystouch-mua",
+      "sort": 57,
+      "published": true,
+      "name": "fairystouch.mua",
+      "role": {
+        "en": "Hair, Makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/fairystouch.mua/"
+    },
+    {
+      "id": "maker-fdomingofilms",
+      "sort": 58,
+      "published": true,
+      "name": "fdomingofilms",
+      "role": {
+        "en": "Videographer, video",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/fdomingofilms/"
     },
     {
       "id": "maker-feyisayo-events",
-      "sort": 15,
+      "sort": 59,
       "published": true,
       "name": "Feyisayo Events",
       "role": {
         "en": "Planner",
         "fr": "Organisation"
       },
-      "url": ""
+      "url": "https://www.instagram.com/feyisayoevents/"
+    },
+    {
+      "id": "maker-fleekstrands",
+      "sort": 60,
+      "published": true,
+      "name": "fleekstrands",
+      "role": {
+        "en": "Makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/fleekstrands/"
     },
     {
       "id": "maker-fleur-le-cordeur",
-      "sort": 16,
+      "sort": 61,
       "published": true,
       "name": "Fleur le Cordeur",
       "role": {
         "en": "Florals",
         "fr": "Fleurs"
       },
-      "url": ""
+      "url": "https://www.instagram.com/fleurlecordeur/"
     },
     {
       "id": "maker-flizzy-crafts",
-      "sort": 17,
+      "sort": 62,
       "published": true,
       "name": "Flizzy Crafts",
       "role": {
         "en": "Bride's hat",
         "fr": "Chapeau de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/flizzycrafts/"
     },
     {
       "id": "maker-glam12-events",
-      "sort": 18,
+      "sort": 63,
       "published": true,
       "name": "Glam12 Events",
       "role": {
         "en": "Planner",
         "fr": "Organisation"
       },
-      "url": ""
+      "url": "https://www.instagram.com/glam12.events/"
+    },
+    {
+      "id": "maker-glambyomoye",
+      "sort": 64,
+      "published": true,
+      "name": "glambyomoye",
+      "role": {
+        "en": "Makeup, MUA",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/glambyomoye/"
+    },
+    {
+      "id": "maker-glow-with-yaro",
+      "sort": 65,
+      "published": true,
+      "name": "glow_with_yaro",
+      "role": {
+        "en": "Makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/glow_with_yaro/"
+    },
+    {
+      "id": "maker-goodhairglobal",
+      "sort": 66,
+      "published": true,
+      "name": "goodhairglobal",
+      "role": {
+        "en": "hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/goodhairglobal/"
+    },
+    {
+      "id": "maker-goodhairltd",
+      "sort": 67,
+      "published": true,
+      "name": "goodhairltd",
+      "role": {
+        "en": "hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/goodhairltd/"
     },
     {
       "id": "maker-grace-lumiere",
-      "sort": 19,
+      "sort": 68,
       "published": true,
       "name": "Grace Lumiere",
       "role": {
         "en": "Bride's outfit",
         "fr": "Tenue de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/grace.lumiere_/"
+    },
+    {
+      "id": "maker-groomstylingbysbr",
+      "sort": 69,
+      "published": true,
+      "name": "groomstylingbysbr",
+      "role": {
+        "en": "Groom Styling and Outfits Curator",
+        "fr": "Stylisme"
+      },
+      "url": "https://www.instagram.com/groomstylingbysbr/"
+    },
+    {
+      "id": "maker-gucci",
+      "sort": 70,
+      "published": true,
+      "name": "gucci",
+      "role": {
+        "en": "Shoes",
+        "fr": "Chaussures"
+      },
+      "url": "https://www.instagram.com/gucci/"
     },
     {
       "id": "maker-haiduong-anhthomay98",
-      "sort": 20,
+      "sort": 71,
       "published": true,
       "name": "haiduong_anhthomay98",
       "role": {
         "en": "Bride's dress",
         "fr": "Robe de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/haiduong_anhthomay98/"
+    },
+    {
+      "id": "maker-hairbyposhclass",
+      "sort": 72,
+      "published": true,
+      "name": "hairbyposhclass",
+      "role": {
+        "en": "Bride's hairstylist, Hairstylist, hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/hairbyposhclass/"
+    },
+    {
+      "id": "maker-heressencebymay",
+      "sort": 73,
+      "published": true,
+      "name": "Heressencebymay",
+      "role": {
+        "en": "makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/Heressencebymay/"
+    },
+    {
+      "id": "maker-honeygee",
+      "sort": 74,
+      "published": true,
+      "name": "honeygee",
+      "role": {
+        "en": "Decor",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/honeygee/"
+    },
+    {
+      "id": "maker-honeygee-concepts",
+      "sort": 75,
+      "published": true,
+      "name": "honeygee_concepts",
+      "role": {
+        "en": "Decor, decor",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/honeygee_concepts/"
     },
     {
       "id": "maker-house-of-dova",
-      "sort": 21,
+      "sort": 76,
       "published": true,
       "name": "House of Dova",
       "role": {
         "en": "Bride's outfit, Bride's look",
         "fr": "Tenue de la mariée, Look de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/house_of_dova/"
     },
     {
       "id": "maker-house-of-voche",
-      "sort": 22,
+      "sort": 77,
       "published": true,
       "name": "House of Voche",
       "role": {
         "en": "Bride's iro and buba",
         "fr": "Iro et buba de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/house_of_voche/"
+    },
+    {
+      "id": "maker-house-of-marvee",
+      "sort": 78,
+      "published": true,
+      "name": "house_of_marvee",
+      "role": {
+        "en": "Bride's Reception Dress",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/house_of_marvee/"
     },
     {
       "id": "maker-hrh-luxury",
-      "sort": 23,
+      "sort": 79,
       "published": true,
       "name": "HRH Luxury",
       "role": {
         "en": "Groom's agbada",
         "fr": "Agbada du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/hrhluxury/"
+    },
+    {
+      "id": "maker-ibeauty-cmr",
+      "sort": 80,
+      "published": true,
+      "name": "ibeauty_cmr_",
+      "role": {
+        "en": "Makeup, Makeup Artist",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/ibeauty_cmr_/"
+    },
+    {
+      "id": "maker-iviecrafts",
+      "sort": 81,
+      "published": true,
+      "name": "iviecrafts",
+      "role": {
+        "en": "Set design, decor",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/iviecrafts/"
+    },
+    {
+      "id": "maker-jaunedenviedecor",
+      "sort": 82,
+      "published": true,
+      "name": "jaunedenviedecor",
+      "role": {
+        "en": "Decor, Decorator/Rentals",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/jaunedenviedecor/"
+    },
+    {
+      "id": "maker-jimmychoo",
+      "sort": 83,
+      "published": true,
+      "name": "jimmychoo",
+      "role": {
+        "en": "Bride's shoes, shoes",
+        "fr": "Chaussures"
+      },
+      "url": "https://www.instagram.com/jimmychoo/"
     },
     {
       "id": "maker-joysleek-fashion",
-      "sort": 24,
+      "sort": 84,
       "published": true,
       "name": "Joysleek Fashion",
       "role": {
         "en": "Designer",
         "fr": "Créateur"
       },
-      "url": ""
+      "url": "https://www.instagram.com/joysleek_fashion/"
+    },
+    {
+      "id": "maker-jsamaiye-bridal",
+      "sort": 85,
+      "published": true,
+      "name": "jsamaiye.bridal",
+      "role": {
+        "en": "Bridal hairstylist, Bride's Hairstylist",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/jsamaiye.bridal/"
     },
     {
       "id": "maker-kevin-cho",
-      "sort": 25,
+      "sort": 86,
       "published": true,
       "name": "Kevin Cho",
       "role": {
         "en": "Groom's outfit, Groom's atoghu, Groom's after party look, Groom's toghu",
         "fr": "Tenue du marié, Atoghu du marié, Tenue d'after du marié, Toghu du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/_kevin_cho_/"
     },
     {
       "id": "maker-la-paris-estate",
-      "sort": 26,
+      "sort": 87,
       "published": true,
       "name": "La Paris Estate",
       "role": {
@@ -7875,238 +8546,513 @@
     },
     {
       "id": "maker-ldm-clo",
-      "sort": 27,
+      "sort": 88,
       "published": true,
       "name": "LDM Clo",
       "role": {
         "en": "Groom's outfit, Groom's suit",
         "fr": "Tenue du marié, Costume du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/ldmclo_ng/"
+    },
+    {
+      "id": "maker-leemah-hairtistry",
+      "sort": 89,
+      "published": true,
+      "name": "leemah_hairtistry",
+      "role": {
+        "en": "Bridal hair, Bride's hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/leemah_hairtistry/"
+    },
+    {
+      "id": "maker-leemahmakeover",
+      "sort": 90,
+      "published": true,
+      "name": "leemahmakeover",
+      "role": {
+        "en": "Bridal makeup, Bride's makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/leemahmakeover/"
     },
     {
       "id": "maker-looks-by-bettie",
-      "sort": 28,
+      "sort": 91,
       "published": true,
       "name": "Looks by Bettie",
       "role": {
         "en": "Bride's makeup",
         "fr": "Maquillage de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/looksbybettie/"
     },
     {
       "id": "maker-lucas-ugo-weddings",
-      "sort": 29,
+      "sort": 92,
       "published": true,
       "name": "Lucas Ugo Weddings",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/lucasugoweddings/"
+    },
+    {
+      "id": "maker-lunax-beads",
+      "sort": 93,
+      "published": true,
+      "name": "lunax_beads",
+      "role": {
+        "en": "Bride's coral jewellery, Jewellry",
+        "fr": "Bijoux"
+      },
+      "url": "https://www.instagram.com/lunax_beads/"
     },
     {
       "id": "maker-luxlubim",
-      "sort": 30,
+      "sort": 94,
       "published": true,
       "name": "Luxlubim",
       "role": {
         "en": "Bride's reception dress, Bride's after party look",
         "fr": "Robe de réception de la mariée, Look d'after de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/luxlubim/"
     },
     {
       "id": "maker-mahaumes",
-      "sort": 31,
+      "sort": 95,
       "published": true,
       "name": "Mahaumes",
       "role": {
         "en": "Bride's dress",
         "fr": "Robe de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/mahaumes/"
     },
     {
       "id": "maker-maison-nwosu",
-      "sort": 32,
+      "sort": 96,
       "published": true,
       "name": "Maison Nwosu",
       "role": {
         "en": "Groom's outfit",
         "fr": "Tenue du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/maisonnwosu/"
     },
     {
       "id": "maker-maison-valentino",
-      "sort": 33,
+      "sort": 97,
       "published": true,
       "name": "Maison Valentino",
       "role": {
         "en": "Shoes",
         "fr": "Chaussures"
       },
-      "url": ""
+      "url": "https://www.instagram.com/maisonvalentino/"
+    },
+    {
+      "id": "maker-makeupbyaston",
+      "sort": 98,
+      "published": true,
+      "name": "makeupbyaston",
+      "role": {
+        "en": "Bridesmaids Makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/makeupbyaston/"
     },
     {
       "id": "maker-marvin-films",
-      "sort": 34,
+      "sort": 99,
       "published": true,
       "name": "Marvin Films",
       "role": {
         "en": "Videography",
         "fr": "Vidéo"
       },
-      "url": ""
+      "url": "https://www.instagram.com/marvinfilms_/"
+    },
+    {
+      "id": "maker-matopeda-atelier",
+      "sort": 100,
+      "published": true,
+      "name": "matopeda.atelier",
+      "role": {
+        "en": "Bride's White Wedding Dress",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/matopeda.atelier/"
     },
     {
       "id": "maker-mazelle-bridal",
-      "sort": 35,
+      "sort": 101,
       "published": true,
       "name": "Mazelle Bridal",
       "role": {
         "en": "Bride's dress, Wedding dress",
         "fr": "Robe de la mariée, Wedding dress"
       },
-      "url": ""
+      "url": "https://www.instagram.com/mazellebridal/"
+    },
+    {
+      "id": "maker-mcefilms",
+      "sort": 102,
+      "published": true,
+      "name": "mcefilms",
+      "role": {
+        "en": "Videographer",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/mcefilms/"
     },
     {
       "id": "maker-midegrey",
-      "sort": 36,
+      "sort": 103,
       "published": true,
       "name": "Midegrey",
       "role": {
         "en": "Bride's dress, Bride's robe, Bride's veil",
         "fr": "Robe de la mariée, Peignoir de la mariée, Voile de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/midegrey/"
     },
     {
       "id": "maker-moore-n-focus",
-      "sort": 37,
+      "sort": 104,
       "published": true,
       "name": "Moore N Focus",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/moorenfocus/"
+    },
+    {
+      "id": "maker-mrpelarge",
+      "sort": 105,
+      "published": true,
+      "name": "mrpelarge",
+      "role": {
+        "en": "Content creator, Video, video",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/mrpelarge/"
+    },
+    {
+      "id": "maker-musebysvc",
+      "sort": 106,
+      "published": true,
+      "name": "Musebysvc",
+      "role": {
+        "en": "jewellery",
+        "fr": "Bijoux"
+      },
+      "url": "https://www.instagram.com/Musebysvc/"
     },
     {
       "id": "maker-ololade-atelier",
-      "sort": 38,
+      "sort": 107,
       "published": true,
       "name": "Ololade Atelier",
       "role": {
         "en": "Bride's outfit",
         "fr": "Tenue de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/ololade_atelier/"
+    },
+    {
+      "id": "maker-oppyphotography",
+      "sort": 108,
+      "published": true,
+      "name": "Oppyphotography",
+      "role": {
+        "en": "video",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/Oppyphotography/"
+    },
+    {
+      "id": "maker-orda-makeup8",
+      "sort": 109,
+      "published": true,
+      "name": "orda_makeup8",
+      "role": {
+        "en": "MUA",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/orda_makeup8/"
     },
     {
       "id": "maker-oseyi-adams",
-      "sort": 39,
+      "sort": 110,
       "published": true,
       "name": "Oseyi Adams",
       "role": {
         "en": "Groom's suit",
         "fr": "Costume du marié"
       },
-      "url": ""
+      "url": "https://www.instagram.com/oseyiadams/"
+    },
+    {
+      "id": "maker-payecreations",
+      "sort": 111,
+      "published": true,
+      "name": "payecreations",
+      "role": {
+        "en": "Content Creators",
+        "fr": "Contenu"
+      },
+      "url": "https://www.instagram.com/payecreations/"
+    },
+    {
+      "id": "maker-pcofilms",
+      "sort": 112,
+      "published": true,
+      "name": "pcofilms",
+      "role": {
+        "en": "video",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/pcofilms/"
+    },
+    {
+      "id": "maker-peace-carmenn",
+      "sort": 113,
+      "published": true,
+      "name": "peace_carmenn",
+      "role": {
+        "en": "Bridal Assistant",
+        "fr": "Bridal Assistant"
+      },
+      "url": "https://www.instagram.com/peace_carmenn/"
     },
     {
       "id": "maker-planned-by-fia",
-      "sort": 40,
+      "sort": 114,
       "published": true,
       "name": "Planned by Fia",
       "role": {
         "en": "Wedding planner",
         "fr": "Organisatrice du mariage"
       },
-      "url": ""
+      "url": "https://www.instagram.com/plannedbyfia/"
+    },
+    {
+      "id": "maker-popeventsllc",
+      "sort": 115,
+      "published": true,
+      "name": "popeventsllc",
+      "role": {
+        "en": "Planner",
+        "fr": "Organisation"
+      },
+      "url": "https://www.instagram.com/popeventsllc/"
     },
     {
       "id": "maker-pretty-faces-by-gold",
-      "sort": 41,
+      "sort": 116,
       "published": true,
       "name": "Pretty Faces by Gold",
       "role": {
         "en": "Bride's makeup",
         "fr": "Maquillage de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/prettyfacesbygold/"
+    },
+    {
+      "id": "maker-prudent-gabriel",
+      "sort": 117,
+      "published": true,
+      "name": "prudent_gabriel",
+      "role": {
+        "en": "designer",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/prudent_gabriel/"
     },
     {
       "id": "maker-prudential-atelier",
-      "sort": 42,
+      "sort": 118,
       "published": true,
       "name": "Prudential Atelier",
       "role": {
         "en": "Bride's outfit",
         "fr": "Tenue de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/prudential_atelier/"
     },
     {
       "id": "maker-rare-by-angel",
-      "sort": 43,
+      "sort": 119,
       "published": true,
       "name": "Rare by Angel",
       "role": {
         "en": "Bride's outfit, Bridal robe",
         "fr": "Tenue de la mariée, Peignoir de mariée"
       },
+      "url": "https://www.instagram.com/rare_by_angel/"
+    },
+    {
+      "id": "maker-revolve",
+      "sort": 120,
+      "published": true,
+      "name": "Revolve",
+      "role": {
+        "en": "Safari Outfit",
+        "fr": "Création"
+      },
       "url": ""
     },
     {
       "id": "maker-robes-by-tinak-atelier",
-      "sort": 44,
+      "sort": 121,
       "published": true,
       "name": "Robes by Tinak Atelier",
       "role": {
         "en": "Bridesmaids",
         "fr": "Demoiselles d'honneur"
       },
-      "url": ""
+      "url": "https://www.instagram.com/robes_by_tinakatelier/"
+    },
+    {
+      "id": "maker-savagevisuals",
+      "sort": 122,
+      "published": true,
+      "name": "savagevisuals_",
+      "role": {
+        "en": "Videographer, video",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/savagevisuals__/"
+    },
+    {
+      "id": "maker-shopkhoi",
+      "sort": 123,
+      "published": true,
+      "name": "shopkhoi",
+      "role": {
+        "en": "Accessories",
+        "fr": "Bijoux"
+      },
+      "url": "https://www.instagram.com/shopkhoi/"
+    },
+    {
+      "id": "maker-silkafricana",
+      "sort": 124,
+      "published": true,
+      "name": "silkafricana",
+      "role": {
+        "en": "String Quartet Dresses",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/silkafricana/"
+    },
+    {
+      "id": "maker-stanlion-clothing",
+      "sort": 125,
+      "published": true,
+      "name": "stanlion_clothing",
+      "role": {
+        "en": "Groomsmen Tux",
+        "fr": "Groomsmen Tux"
+      },
+      "url": "https://www.instagram.com/stanlion_clothing/"
     },
     {
       "id": "maker-studio-madoch",
-      "sort": 45,
+      "sort": 126,
       "published": true,
       "name": "Studio Madoch",
       "role": {
         "en": "Suit",
         "fr": "Costume"
       },
-      "url": ""
+      "url": "https://www.instagram.com/studiomadoch/"
+    },
+    {
+      "id": "maker-style-by-ruvero",
+      "sort": 127,
+      "published": true,
+      "name": "style_by_ruvero",
+      "role": {
+        "en": "Bridal Styling and Outfits Curator",
+        "fr": "Stylisme"
+      },
+      "url": "https://www.instagram.com/style_by_ruvero/"
+    },
+    {
+      "id": "maker-styledbyessa",
+      "sort": 128,
+      "published": true,
+      "name": "styledbyessa",
+      "role": {
+        "en": "Bride's Hairstylist, Hair, hairstyle, Hairstylist, hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/styledbyessa/"
+    },
+    {
+      "id": "maker-successevent-s",
+      "sort": 129,
+      "published": true,
+      "name": "successevent_s",
+      "role": {
+        "en": "Wedding Decor",
+        "fr": "Décor"
+      },
+      "url": "https://www.instagram.com/successevent_s/"
+    },
+    {
+      "id": "maker-suitsupply",
+      "sort": 130,
+      "published": true,
+      "name": "suitsupply",
+      "role": {
+        "en": "groom's suit",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/suitsupply/"
     },
     {
       "id": "maker-teeymex-studios",
-      "sort": 46,
+      "sort": 131,
       "published": true,
       "name": "Teeymex Studios",
       "role": {
         "en": "Photography",
         "fr": "Photographie"
       },
-      "url": ""
+      "url": "https://www.instagram.com/teeymexstudios/"
     },
     {
       "id": "maker-temmykiaz-events",
-      "sort": 47,
+      "sort": 132,
       "published": true,
       "name": "Temmykiaz Events",
       "role": {
         "en": "Wedding planner, Planner",
         "fr": "Organisatrice du mariage, Organisation"
       },
-      "url": ""
+      "url": "https://www.instagram.com/temmykiazevents/"
+    },
+    {
+      "id": "maker-temmysgele",
+      "sort": 133,
+      "published": true,
+      "name": "temmysgele",
+      "role": {
+        "en": "Bride's Gele artist, hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/temmysgele/"
     },
     {
       "id": "maker-the-fan-atelier",
-      "sort": 48,
+      "sort": 134,
       "published": true,
       "name": "The Fan Atelier",
       "role": {
@@ -8117,47 +9063,179 @@
     },
     {
       "id": "maker-the-moment",
-      "sort": 49,
+      "sort": 135,
       "published": true,
       "name": "The Moment",
       "role": {
         "en": "Photography, Videography",
         "fr": "Photographie, Vidéo"
       },
-      "url": ""
+      "url": "https://www.instagram.com/themoment_237/"
+    },
+    {
+      "id": "maker-thekatchyglam",
+      "sort": 136,
+      "published": true,
+      "name": "thekatchyglam",
+      "role": {
+        "en": "Bride's MUA, Mua, makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/thekatchyglam/"
+    },
+    {
+      "id": "maker-thelovearchives-co",
+      "sort": 137,
+      "published": true,
+      "name": "thelovearchives.co",
+      "role": {
+        "en": "Content",
+        "fr": "Contenu"
+      },
+      "url": "https://www.instagram.com/thelovearchives.co/"
+    },
+    {
+      "id": "maker-thescbeauty",
+      "sort": 138,
+      "published": true,
+      "name": "thescbeauty",
+      "role": {
+        "en": "Bridesmaids Hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/thescbeauty/"
+    },
+    {
+      "id": "maker-thewigs237",
+      "sort": 139,
+      "published": true,
+      "name": "thewigs237",
+      "role": {
+        "en": "Hair stylist",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/thewigs237/"
+    },
+    {
+      "id": "maker-tinathan-official",
+      "sort": 140,
+      "published": true,
+      "name": "tinathan.official",
+      "role": {
+        "en": "Groom's Reception, Groom's Tux",
+        "fr": "Groom's Reception, Groom's Tux"
+      },
+      "url": "https://www.instagram.com/tinathan.official/"
+    },
+    {
+      "id": "maker-tolufelix-mua",
+      "sort": 141,
+      "published": true,
+      "name": "tolufelix_mua",
+      "role": {
+        "en": "makeup",
+        "fr": "Maquillage"
+      },
+      "url": "https://www.instagram.com/tolufelix_mua/"
+    },
+    {
+      "id": "maker-tophertonyjewelery",
+      "sort": 142,
+      "published": true,
+      "name": "tophertonyjewelery",
+      "role": {
+        "en": "Bride's accessories, Bride's jewellery, Groom's accessories, Groom's staff, Jewellry, jewellery",
+        "fr": "Bijoux"
+      },
+      "url": "https://www.instagram.com/tophertonyjewelery/"
+    },
+    {
+      "id": "maker-unkwnprince",
+      "sort": 143,
+      "published": true,
+      "name": "unkwnprince",
+      "role": {
+        "en": "Videographer",
+        "fr": "Vidéo"
+      },
+      "url": "https://www.instagram.com/unkwnprince/"
     },
     {
       "id": "maker-versace",
-      "sort": 50,
+      "sort": 144,
       "published": true,
       "name": "Versace",
       "role": {
         "en": "Bride's shoes",
         "fr": "Chaussures de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/versace/"
+    },
+    {
+      "id": "maker-vestir-gh",
+      "sort": 145,
+      "published": true,
+      "name": "vestir_gh",
+      "role": {
+        "en": "Bride's handfan",
+        "fr": "Bride's handfan"
+      },
+      "url": "https://www.instagram.com/vestir_gh/"
     },
     {
       "id": "maker-victoria-ash-couture",
-      "sort": 51,
+      "sort": 146,
       "published": true,
       "name": "Victoria Ash Couture",
       "role": {
         "en": "Bride's outfit",
         "fr": "Tenue de la mariée"
       },
-      "url": ""
+      "url": "https://www.instagram.com/victoriaashcouture/"
     },
     {
       "id": "maker-wigs-by-luluu",
-      "sort": 52,
+      "sort": 147,
       "published": true,
       "name": "Wigs by Luluu",
       "role": {
         "en": "Hair",
         "fr": "Cheveux"
       },
-      "url": ""
+      "url": "https://www.instagram.com/wigsbyluluu/"
+    },
+    {
+      "id": "maker-wigsnweavesbylayo",
+      "sort": 148,
+      "published": true,
+      "name": "wigsnweavesbylayo",
+      "role": {
+        "en": "hair",
+        "fr": "Cheveux"
+      },
+      "url": "https://www.instagram.com/wigsnweavesbylayo/"
+    },
+    {
+      "id": "maker-ysl",
+      "sort": 149,
+      "published": true,
+      "name": "ysl",
+      "role": {
+        "en": "Groom's shoes",
+        "fr": "Chaussures"
+      },
+      "url": "https://www.instagram.com/ysl/"
+    },
+    {
+      "id": "maker-zaynabsaphirng",
+      "sort": 150,
+      "published": true,
+      "name": "zaynabsaphirng",
+      "role": {
+        "en": "Bridal Robe",
+        "fr": "Création"
+      },
+      "url": "https://www.instagram.com/zaynabsaphirng/"
     }
   ],
   "policies": [
