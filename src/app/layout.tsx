@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   },
 };
 
-const themeBoot = `try{var t=localStorage.getItem('ayams-theme');var d=t?t==='dark':window.matchMedia('(prefers-color-scheme: dark)').matches;if(d)document.documentElement.classList.add('dark')}catch(e){}`;
+const themeBoot = `try{if(localStorage.getItem('ayams-theme')==='dark')document.documentElement.classList.add('dark')}catch(e){}`;
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   let locale = "en";
