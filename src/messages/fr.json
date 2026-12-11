@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "AYAMSSTYLES",
+    "description": "Stylisme de garde-robe nuptiale. États-Unis, Cameroun, Lagos, et dans le monde."
+  },
+  "nav": {
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "process": "Processus",
+    "about": "À propos",
+    "policies": "Politiques",
+    "enquire": "Écrire",
+    "menu": "Menu",
+    "close": "Fermer"
+  },
+  "footer": {
+    "questions": "Questions",
+    "policies": "Politiques",
+    "collaborators": "Collaborateurs",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "rights": "Tous droits réservés."
+  },
+  "theme": {
+    "toDark": "Mode sombre",
+    "toLight": "Mode clair"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "back": "Retour",
+  "admin": {
+    "studio": "Studio",
+    "overview": "Aperçu",
+    "portfolios": "Portfolios",
+    "weddings": "Mariages",
+    "services": "Services",
+    "process": "Processus",
+    "story": "Histoire",
+    "questions": "Questions",
+    "policies": "Politiques",
+    "words": "Mots",
+    "houses": "Maisons",
+    "enquiries": "Demandes",
+    "settings": "Réglages",
+    "viewSite": "Voir le site",
+    "signOut": "Sortir",
+    "menu": "Menu",
+    "close": "Fermer"
+  },
+  "cookies": {
+    "body": "Les cookies gardent ce choix et montrent les pages les plus vues. Rien n'est vendu.",
+    "accept": "Accepter",
+    "decline": "Refuser"
+  },
+  "home": {
+    "selected": "Portfolio",
+    "allPortfolios": "Tous les portfolios",
+    "seePortfolios": "Voir les portfolios",
+    "illustrationSnippet": "AYAMSSTYLES dessine et style chacune des tenues montrées ici. Le dessin commence avec elle. Elle accorde ensuite une licence sur ce dessin à un créateur ou à une maison, qui réalise le vêtement à partir de son illustration.",
+    "illustrationLink": "Les illustrations",
+    "manifestoLabel": "Le travail",
+    "fromPage": "De la page au jour",
+    "thePage": "La page",
+    "theDay": "Le jour",
+    "services": "Services",
+    "allServices": "Tous les services",
+    "process": "Le processus",
+    "words": "Mots",
+    "houses": "Maisons et artisans",
+    "closingTitle": "Écrire à AYAMSSTYLES",
+    "closing": "Écrire",
+    "closingBody": "La date, la ville, et ce dont vous avez besoin.",
+    "emptyWork": "Les looks arrivent bientôt."
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "lede": "Chaque dossier est un couple. Ouvrez-le pour voir leurs mariages, la ville, l'année, l'illustration et les photographies.",
+    "empty": "Les portfolios arrivent bientôt.",
+    "weddings": "mariages",
+    "open": "Ouvrir",
+    "categories": {
+      "civil": "Mariage civil",
+      "white": "Mariage blanc",
+      "traditional": "Mariage traditionnel",
+      "reception": "Réception",
+      "couple": "Le couple",
+      "editorial": "Éditorial",
+      "weekend": "Week-end"
+    }
+  },
+  "illustrations": {
+    "title": "Les illustrations",
+    "lede": "Le dessin vient d'abord. Le vêtement en est issu.",
+    "body": "AYAMSSTYLES dessine et style chacune des tenues montrées ici. Le dessin commence avec elle. Elle choisit la forme, le tissu et les détails, puis elle les pose sur la page en illustration.\n\nElle accorde ensuite une licence sur ce dessin à un créateur ou à une maison. Ils coupent et cousent le vêtement à partir de son dessin, pour qu'il puisse être porté. Leur part est la réalisation. Le modèle est le sien.\n\nUn créateur, une maison ou un photographe peut être nommé dans les crédits pour la part qu'il a prise. Ce crédit n'autorise pas à présenter le modèle comme le sien, à vendre le dessin, ou à présenter la tenue comme une création dont il serait l'auteur.\n\nL'illustration, la direction et le stylisme final restent le travail d'AYAMSSTYLES."
+  },
+  "look": {
+    "fromPage": "De la page au jour",
+    "thePage": "La page",
+    "theDay": "Le jour",
+    "story": "L'histoire",
+    "credits": "Crédits"
+  },
+  "services": {
+    "title": "Services",
+    "lede": "Les honoraires se discutent en privé.",
+    "enquire": "Écrire",
+    "uponRequest": "Sur demande"
+  },
+  "process": {
+    "title": "Processus",
+    "lede": "De la première conversation au dernier look de la journée."
+  },
+  "about": {
+    "title": "À propos",
+    "lede": "Stylisme de garde-robe nuptiale."
+  },
+  "collaborators": {
+    "title": "Collaborateurs",
+    "lede": "Maisons, artisans et artistes avec qui AYAMSSTYLES travaille.",
+    "empty": "Les ateliers seront nommés ici."
+  },
+  "questions": {
+    "title": "Questions",
+    "lede": "Avant d'écrire."
+  },
+  "policies": {
+    "title": "Politiques",
+    "lede": "Comment une réservation est tenue, changée et soignée.",
+    "draft": "Brouillon. Ce n'est pas un document juridique."
+  },
+  "enquire": {
+    "title": "Écrire",
+    "lede": "La date, la ville, et ce dont vous avez besoin.",
+    "name": "Nom",
+    "email": "Email",
+    "phone": "Téléphone",
+    "date": "Date du mariage",
+    "city": "Ville",
+    "need": "Ce dont vous avez besoin",
+    "message": "Message",
+    "send": "Envoyer",
+    "sending": "Envoi",
+    "successTitle": "Votre note est chez AYAMSSTYLES",
+    "successBody": "Une réponse vous sera envoyée personnellement.",
+    "error": "La note n'a pas pu partir. Veuillez réessayer.",
+    "needs": {
+      "bridal": "Garde-robe de la mariée",
+      "traditional": "Stylisme traditionnel et culturel",
+      "couple": "Stylisme de couple",
+      "weekend": "Le week-end de mariage",
+      "destination": "Stylisme de destination",
+      "unsure": "Pas encore sûr"
+    }
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "body": "Revenez à l'accueil, ou écrivez au studio.",
+    "home": "Accueil"
+  }
+}

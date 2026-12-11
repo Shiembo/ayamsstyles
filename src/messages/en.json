@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "AYAMSSTYLES",
+    "description": "Bridal wardrobe styling. USA, Cameroon, Lagos, and worldwide."
+  },
+  "nav": {
+    "portfolio": "Portfolio",
+    "services": "Services",
+    "process": "Process",
+    "about": "About",
+    "policies": "Policies",
+    "enquire": "Enquire",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "footer": {
+    "questions": "Questions",
+    "policies": "Policies",
+    "collaborators": "Collaborators",
+    "instagram": "Instagram",
+    "tiktok": "TikTok",
+    "rights": "All rights reserved."
+  },
+  "theme": {
+    "toDark": "Use dark",
+    "toLight": "Use light"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "back": "Back",
+  "admin": {
+    "studio": "Studio",
+    "overview": "Overview",
+    "portfolios": "Portfolios",
+    "weddings": "Weddings",
+    "services": "Services",
+    "process": "Process",
+    "story": "Story",
+    "questions": "Questions",
+    "policies": "Policies",
+    "words": "Words",
+    "houses": "Houses",
+    "enquiries": "Enquiries",
+    "settings": "Settings",
+    "viewSite": "View site",
+    "signOut": "Sign out",
+    "menu": "Menu",
+    "close": "Close"
+  },
+  "cookies": {
+    "body": "Cookies remember this choice and show which pages are used. Nothing is sold.",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "home": {
+    "selected": "Portfolio",
+    "allPortfolios": "All portfolios",
+    "seePortfolios": "See the portfolios",
+    "illustrationSnippet": "AYAMSSTYLES designs and styles every outfit shown here. The drawing starts with her. She then licences that design to a designer or a house, and they make the garment from her illustration.",
+    "illustrationLink": "The illustrations",
+    "manifestoLabel": "The work",
+    "fromPage": "From the page to the day",
+    "thePage": "The page",
+    "theDay": "The day",
+    "services": "Services",
+    "allServices": "All services",
+    "process": "The process",
+    "words": "Words",
+    "houses": "Houses and makers",
+    "closingTitle": "Enquire with AYAMSSTYLES",
+    "closing": "Enquire",
+    "closingBody": "Date, city, and what you need.",
+    "emptyWork": "Looks coming soon."
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "lede": "Each folder is a couple. Open one to see their weddings, the city, the year, the illustration, and the photographs.",
+    "empty": "Portfolios coming soon.",
+    "weddings": "weddings",
+    "open": "Open",
+    "categories": {
+      "civil": "Civil wedding",
+      "white": "White wedding",
+      "traditional": "Traditional wedding",
+      "reception": "Reception",
+      "couple": "The couple",
+      "editorial": "Editorial",
+      "weekend": "Weekend"
+    }
+  },
+  "illustrations": {
+    "title": "The illustrations",
+    "lede": "The drawing comes first. The garment is made from it.",
+    "body": "AYAMSSTYLES designs and styles every outfit shown here. The drawing starts with her. She chooses the shape, the cloth, and the details, and she puts them on the page as an illustration.\n\nShe then licences that design to a designer or a house. They cut and sew the garment from her drawing so it can be worn. Their work is the making. The design is hers.\n\nA designer, a house, or a photographer may be named in the credits for the part they played. That credit is not permission to claim the design as their own, to sell the drawing, or to present the outfit as a creation they authored.\n\nThe illustration, the direction, and the finished styling remain the work of AYAMSSTYLES."
+  },
+  "look": {
+    "fromPage": "From the page to the day",
+    "thePage": "The page",
+    "theDay": "The day",
+    "story": "The story",
+    "credits": "Credits"
+  },
+  "services": {
+    "title": "Services",
+    "lede": "Fees are discussed in private.",
+    "enquire": "Enquire",
+    "uponRequest": "Upon request"
+  },
+  "process": {
+    "title": "Process",
+    "lede": "From the first conversation to the last look of the day."
+  },
+  "about": {
+    "title": "About",
+    "lede": "Bridal wardrobe styling."
+  },
+  "collaborators": {
+    "title": "Collaborators",
+    "lede": "Houses, makers, and artists AYAMSSTYLES works with.",
+    "empty": "Makers will be named here."
+  },
+  "questions": {
+    "title": "Questions",
+    "lede": "Before you enquire."
+  },
+  "policies": {
+    "title": "Policies",
+    "lede": "How a booking is held, changed, and cared for.",
+    "draft": "Draft. Not a legal document."
+  },
+  "enquire": {
+    "title": "Enquire",
+    "lede": "Date, city, and what you need.",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "date": "Wedding date",
+    "city": "City",
+    "need": "What you need",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending",
+    "successTitle": "Your note is with AYAMSSTYLES",
+    "successBody": "A reply will come to you personally.",
+    "error": "The note could not be sent. Please try again.",
+    "needs": {
+      "bridal": "Bridal wardrobe",
+      "traditional": "Traditional and cultural styling",
+      "couple": "Couple styling",
+      "weekend": "The wedding weekend",
+      "destination": "Destination styling",
+      "unsure": "Not sure yet"
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "Return home, or write to the studio.",
+    "home": "Home"
+  }
+}
