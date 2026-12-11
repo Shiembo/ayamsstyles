@@ -193,9 +193,14 @@ export function CollaboratorsForm({ initial }: { initial: Collaborator[] }) {
           </label>
           <PairField label="Role" value={item.role} onChange={(role) => setItems(items.map((row, i) => (i === index ? { ...row, role } : row)))} />
           <label className="grid gap-2 text-[0.68rem] uppercase tracking-[0.16em] text-muted">
-            Link
+            Instagram
             <input className="field" value={item.url} onChange={(event) => setItems(items.map((row, i) => (i === index ? { ...row, url: event.target.value } : row)))} />
           </label>
+          {item.url ? (
+            <a href={item.url} target="_blank" rel="noreferrer" className="text-[0.68rem] uppercase tracking-[0.16em] text-accent">
+              Open Instagram
+            </a>
+          ) : null}
           <label className="flex items-center gap-2 text-sm">
             <input type="checkbox" checked={item.published} onChange={(event) => setItems(items.map((row, i) => (i === index ? { ...row, published: event.target.checked } : row)))} />
             Published

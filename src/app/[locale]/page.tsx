@@ -132,12 +132,12 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
       {store.illustrations.published ? (
         <section className="border-t border-line bg-hero text-hero-fg">
-          <div className="mx-auto max-w-6xl px-5 py-20 md:px-8 md:py-28">
+          <div className="mx-auto max-w-6xl px-5 py-14 md:px-8 md:py-16">
             <p className="text-[0.68rem] uppercase tracking-[0.28em] text-gold">{text(store.illustrations.eyebrow, locale)}</p>
-            <p className="mt-8 max-w-none text-[clamp(1.9rem,4.4vw,3.4rem)] leading-[1.12]" style={{ fontFamily: "var(--font-serif), serif" }}>
+            <p className="mt-6 max-w-3xl text-[clamp(1.2rem,2vw,1.55rem)] leading-relaxed" style={{ fontFamily: "var(--font-serif), serif" }}>
               {text(store.illustrations.body, locale)}
             </p>
-            <Link href="/illustrations" className="mt-10 inline-block text-[0.68rem] uppercase tracking-[0.18em] text-gold">
+            <Link href="/illustrations" className="mt-8 inline-block text-[0.68rem] uppercase tracking-[0.18em] text-gold">
               {t("illustrationLink")}
             </Link>
             {drawings.length ? (
