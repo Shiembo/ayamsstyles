@@ -2113,7 +2113,38 @@
           }
         }
       ],
-      "credits": []
+      "credits": [
+        {
+          "id": "cr-asha-dress",
+          "role": {
+            "en": "Bride's dress",
+            "fr": "Robe de la mariée"
+          },
+          "name": "Mahaumes",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-asha-groom",
+          "role": {
+            "en": "Groom's outfit",
+            "fr": "Tenue du marié"
+          },
+          "name": "Maison Nwosu",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-asha-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Teeymex Studios",
+          "url": "",
+          "sort": 2
+        }
+      ]
     },
     {
       "id": "look-fitgirl-jewel",
@@ -2578,8 +2609,8 @@
       "sort": 4,
       "published": true,
       "names": {
-        "en": "A S H A and F I D E L I S",
-        "fr": "A S H A et F I D E L I S"
+        "en": "Asha and Fidelis",
+        "fr": "Asha et Fidelis"
       }
     },
     {
