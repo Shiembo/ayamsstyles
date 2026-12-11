@@ -6,9 +6,9 @@ export default async function CollaboratorsAdminPage() {
   const store = await getStore();
   return (
     <div>
-      <h1 className="mb-3 type-page">Houses</h1>
+      <h1 className="mb-3 type-page">Makers</h1>
       <p className="mb-6 max-w-xl text-sm text-muted">
-        Names stay off the public site until you publish the page in Settings.
+        Designers and makers stay off the public site until you turn on Show makers in Settings.
       </p>
       <CollaboratorsForm initial={bySort(store.collaborators)} />
     </div>

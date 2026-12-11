@@ -28,7 +28,6 @@ export default async function CouplePage({
   const locale = raw as Locale;
   setRequestLocale(locale);
   const t = await getTranslations("portfolio");
-  const lookT = await getTranslations("look");
   const store = await getStore();
   const couple = store.couples.find((item) => item.slug === slug && item.published);
   const weddings = couple ? weddingsFor(store.looks, couple.id) : [];
@@ -47,45 +46,23 @@ export default async function CouplePage({
       <div className="mx-auto max-w-6xl px-5 pb-24 md:px-8">
         {weddings.map((look) => {
           const images = bySort(look.images);
-          const sketches = images.filter((image) => image.kind === "sketch");
-          const finished = images.filter((image) => image.kind === "finished");
+          const cover = images.find((image) => image.kind === "finished") ?? images[0];
           return (
             <section key={look.id} className="border-t border-line py-12">
-              <div className="flex flex-wrap items-end justify-between gap-4">
-                <div>
-                  <h2 className="type-heading">{t(`categories.${look.category}`)}</h2>
-                  {look.city || look.year ? (
-                    <p className="mt-2 text-sm text-muted">{[look.city, look.year].filter(Boolean).join(" · ")}</p>
-                  ) : null}
-                </div>
-                <Link href={`/work/${look.slug}`} className="text-[0.68rem] uppercase tracking-[0.16em] text-accent">
-                  {t("open")}
+              <h2 className="type-heading">{text(look.title, locale)}</h2>
+              <p className="mt-2 text-sm text-muted">
+                {[t(`categories.${look.category}`), look.city, look.year].filter(Boolean).join(" · ")}
+              </p>
+              {cover ? (
+                <Link href={`/work/${look.slug}`} className="mt-8 block max-w-sm">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={cover.path}
+                    alt={text(cover.alt, locale) || name}
+                    className="aspect-[3/4] w-full object-cover object-top"
+                  />
                 </Link>
-              </div>
-              {sketches.length ? (
-                <div className="mt-8">
-                  <p className="mb-4 text-[0.68rem] uppercase tracking-[0.16em] text-muted">{lookT("thePage")}</p>
-                  <ul className={`grid gap-6 ${sketches.length > 1 ? "sm:grid-cols-2" : "max-w-md"}`}>
-                    {sketches.map((image) => (
-                      <li key={image.id}>
-                        {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={image.path} alt={text(image.alt, locale) || name} className="aspect-[3/4] w-full object-cover object-top" />
-                      </li>
-                    ))}
-                  </ul>
-                </div>
               ) : null}
-              {finished.length ? (
-                <ul className={`grid gap-6 ${finished.length > 1 ? "sm:grid-cols-2" : "max-w-md"} ${sketches.length ? "mt-4" : "mt-8"}`}>
-                  {finished.map((image) => (
-                    <li key={image.id}>
-                      {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={image.path} alt={text(image.alt, locale) || name} className="aspect-[3/4] w-full object-cover object-top" />
-                    </li>
-                  ))}
-                </ul>
-              ) : null}
-              {text(look.story, locale) ? <p className="mt-6 max-w-xl text-sm leading-7 text-muted">{text(look.story, locale)}</p> : null}
             </section>
           );
         })}

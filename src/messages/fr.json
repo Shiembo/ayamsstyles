@@ -17,7 +17,7 @@
   "footer": {
     "questions": "Questions",
     "policies": "Politiques",
-    "collaborators": "Collaborateurs",
+    "collaborators": "Artisans",
     "instagram": "Instagram",
     "tiktok": "TikTok",
     "rights": "Tous droits réservés."
@@ -41,7 +41,7 @@
     "questions": "Questions",
     "policies": "Politiques",
     "words": "Mots",
-    "houses": "Maisons",
+    "houses": "Artisans",
     "enquiries": "Demandes",
     "settings": "Réglages",
     "viewSite": "Voir le site",
@@ -68,7 +68,7 @@
     "allServices": "Tous les services",
     "process": "Le processus",
     "words": "Mots",
-    "houses": "Maisons et artisans",
+    "houses": "Artisans",
     "closingTitle": "Écrire à AYAMSSTYLES",
     "closing": "Écrire",
     "closingBody": "La date, la ville, et ce dont vous avez besoin.",
@@ -100,7 +100,10 @@
     "thePage": "La page",
     "theDay": "Le jour",
     "story": "L'histoire",
-    "credits": "Crédits"
+    "credits": "Crédits",
+    "close": "Fermer",
+    "previous": "Précédent",
+    "next": "Suivant"
   },
   "services": {
     "title": "Services",
@@ -117,8 +120,8 @@
     "lede": "Stylisme de garde-robe nuptiale."
   },
   "collaborators": {
-    "title": "Collaborateurs",
-    "lede": "Maisons, artisans et artistes avec qui AYAMSSTYLES travaille.",
+    "title": "Artisans",
+    "lede": "Créateurs, artisans et artistes avec qui AYAMSSTYLES travaille.",
     "empty": "Les ateliers seront nommés ici."
   },
   "questions": {

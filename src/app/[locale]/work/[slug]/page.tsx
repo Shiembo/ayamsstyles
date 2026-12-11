@@ -5,6 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { getStore } from "@/lib/content";
 import { coupleName } from "@/lib/portfolio";
 import { bySort, text, type Locale } from "@/lib/types";
+import { PhotoGallery } from "@/components/photo-gallery";
 import { Prose } from "@/components/page-intro";
 
 export async function generateMetadata({
@@ -35,9 +36,11 @@ export default async function LookPage({
   if (!look) notFound();
   const couple = store.couples.find((item) => item.id === look.coupleId && item.published);
 
-  const images = bySort(look.images);
-  const sketches = images.filter((image) => image.kind === "sketch");
-  const finished = images.filter((image) => image.kind === "finished");
+  const images = bySort(look.images).filter((image) => image.kind === "finished");
+  const gallery = (images.length ? images : bySort(look.images)).map((image) => ({
+    src: image.path,
+    alt: text(image.alt, locale) || text(look.title, locale),
+  }));
   const credits = bySort(look.credits);
 
   return (
@@ -55,52 +58,10 @@ export default async function LookPage({
         ) : null}
       </header>
 
-      {finished[0] ? (
-        <div className="mx-auto max-w-6xl px-5 md:px-8">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src={finished[0].path}
-            alt={text(finished[0].alt, locale) || text(look.title, locale)}
-            className="max-h-[85vh] w-full object-cover"
-          />
+      {gallery.length ? (
+        <div className="mx-auto max-w-3xl px-5 md:px-8">
+          <PhotoGallery images={gallery} labels={{ close: t("close"), previous: t("previous"), next: t("next") }} />
         </div>
-      ) : null}
-
-      {finished.length > 1 ? (
-        <ul className="mx-auto mt-6 grid max-w-6xl gap-6 px-5 md:grid-cols-2 md:px-8">
-          {finished.slice(1).map((image) => (
-            <li key={image.id}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={image.path} alt={text(image.alt, locale) || text(look.title, locale)} className="w-full object-cover" />
-            </li>
-          ))}
-        </ul>
-      ) : null}
-
-      {sketches.length && finished.length ? (
-        <section className="mx-auto max-w-6xl px-5 py-20 md:px-8">
-          <h2 className="type-page">{t("fromPage")}</h2>
-          <div className="mt-8 grid gap-8 md:grid-cols-2">
-            <div>
-              <p className="mb-4 text-[0.68rem] uppercase tracking-[0.16em] text-muted">{t("thePage")}</p>
-              <div className="grid gap-4">
-                {sketches.map((image) => (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img key={image.id} src={image.path} alt={text(image.alt, locale) || t("thePage")} className="w-full object-cover" />
-                ))}
-              </div>
-            </div>
-            <div>
-              <p className="mb-4 text-[0.68rem] uppercase tracking-[0.16em] text-muted">{t("theDay")}</p>
-              <div className="grid gap-4">
-                {finished.map((image) => (
-                  // eslint-disable-next-line @next/next/no-img-element
-                  <img key={image.id} src={image.path} alt={text(image.alt, locale) || t("theDay")} className="w-full object-cover" />
-                ))}
-              </div>
-            </div>
-          </div>
-        </section>
       ) : null}
 
       {text(look.story, locale) ? (

@@ -96,6 +96,86 @@
             "en": "Mambo and Carlton at St Pancras in pinstripes and ivory",
             "fr": "Mambo et Carlton à St Pancras, rayures et ivoire"
           }
+        },
+        {
+          "id": "img-mambo-04",
+          "path": "/work/mambo-carlton/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
+        },
+        {
+          "id": "img-mambo-05",
+          "path": "/work/mambo-carlton/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
+        },
+        {
+          "id": "img-mambo-06",
+          "path": "/work/mambo-carlton/06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
+        },
+        {
+          "id": "img-mambo-07",
+          "path": "/work/mambo-carlton/07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
+        },
+        {
+          "id": "img-mambo-08",
+          "path": "/work/mambo-carlton/08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
+        },
+        {
+          "id": "img-mambo-09",
+          "path": "/work/mambo-carlton/09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
+        },
+        {
+          "id": "img-mambo-10",
+          "path": "/work/mambo-carlton/10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
+        },
+        {
+          "id": "img-mambo-11",
+          "path": "/work/mambo-carlton/11.jpg",
+          "kind": "finished",
+          "sort": 10,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo et Carlton à Londres"
+          }
         }
       ],
       "credits": [
@@ -152,11 +232,174 @@
       ]
     },
     {
-      "id": "look-lehna-bk-white",
+      "id": "look-sweetest-commitment",
+      "slug": "traditional-sawa",
+      "coupleId": "couple-sweetest-commitment",
+      "category": "traditional",
+      "city": "Douala",
+      "year": null,
+      "featured": true,
+      "published": true,
+      "sort": 2,
+      "title": {
+        "en": "Traditional wedding",
+        "fr": "Mariage traditionnel"
+      },
+      "story": {
+        "en": "The Sweetest Commitment, chapter one, Sawa. A Douala princess and her Kom prince, in kaba ngondo and sanja. AYAMSSTYLES styled the couple.",
+        "fr": "The Sweetest Commitment, chapitre un, Sawa. Une princesse Douala et son prince Kom, en kaba ngondo et sanja. AYAMSSTYLES a habillé le couple."
+      },
+      "images": [
+        {
+          "id": "img-sawa-01",
+          "path": "/work/sweetest-commitment/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-02",
+          "path": "/work/sweetest-commitment/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-03",
+          "path": "/work/sweetest-commitment/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-04",
+          "path": "/work/sweetest-commitment/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-05",
+          "path": "/work/sweetest-commitment/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-06",
+          "path": "/work/sweetest-commitment/06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-07",
+          "path": "/work/sweetest-commitment/07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-08",
+          "path": "/work/sweetest-commitment/08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        },
+        {
+          "id": "img-sawa-09",
+          "path": "/work/sweetest-commitment/09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "A Douala princess and her Kom prince in Sawa dress",
+            "fr": "Une princesse Douala et son prince Kom en tenue sawa"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-sawa-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "AS Films",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-sawa-bride",
+          "role": {
+            "en": "Bride's outfit",
+            "fr": "Tenue de la mariée"
+          },
+          "name": "Adopolra",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-sawa-groom",
+          "role": {
+            "en": "Groom's outfit",
+            "fr": "Tenue du marié"
+          },
+          "name": "Kevin Cho",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-sawa-hair",
+          "role": {
+            "en": "Hair",
+            "fr": "Cheveux"
+          },
+          "name": "Wigs by Luluu",
+          "url": "",
+          "sort": 3
+        },
+        {
+          "id": "cr-sawa-fan",
+          "role": {
+            "en": "Bridal fan",
+            "fr": "Éventail"
+          },
+          "name": "The Fan Atelier",
+          "url": "",
+          "sort": 4
+        }
+      ]
+    },
+    {
+      "id": "look-lehna-white",
       "slug": "white-franschhoek",
       "coupleId": "couple-lehna-bk",
       "category": "white",
-      "city": "Franschhoek",
+      "city": "Cape Town",
       "year": 2026,
       "featured": true,
       "published": true,
@@ -166,24 +409,224 @@
         "fr": "Mariage blanc"
       },
       "story": {
-        "en": "Lehna and BK, 24 October 2026, at La Paris Estate in Franschhoek. AYAMSSTYLES styled the couple for the white wedding. The gown is by Mazelle Bridal.",
-        "fr": "Lehna et BK, le 24 octobre 2026, à La Paris Estate, à Franschhoek. AYAMSSTYLES a habillé le couple pour le mariage blanc. La robe est de Mazelle Bridal."
+        "en": "Officially, legally, and forever Mrs. Kidze. Lehna and BK, Cape Town, October 2026. AYAMSSTYLES styled the bride.",
+        "fr": "Officiellement, légalement, et pour toujours Mrs. Kidze. Lehna et BK, au Cap, en octobre 2026. AYAMSSTYLES a habillé la mariée."
       },
       "images": [
         {
-          "id": "img-lb-ceremony",
-          "path": "/work/lehna-bk/ceremony.jpg",
+          "id": "img-lehna-white-01",
+          "path": "/work/lehna-bk/white-01.jpg",
           "kind": "finished",
           "sort": 0,
           "alt": {
-            "en": "Lehna and BK at their white wedding in Franschhoek",
-            "fr": "Lehna et BK à leur mariage blanc à Franschhoek"
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-02",
+          "path": "/work/lehna-bk/white-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-03",
+          "path": "/work/lehna-bk/white-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-04",
+          "path": "/work/lehna-bk/white-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-05",
+          "path": "/work/lehna-bk/white-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-06",
+          "path": "/work/lehna-bk/white-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-07",
+          "path": "/work/lehna-bk/white-07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-08",
+          "path": "/work/lehna-bk/white-08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-09",
+          "path": "/work/lehna-bk/white-09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-10",
+          "path": "/work/lehna-bk/white-10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-11",
+          "path": "/work/lehna-bk/white-11.jpg",
+          "kind": "finished",
+          "sort": 10,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-12",
+          "path": "/work/lehna-bk/white-12.jpg",
+          "kind": "finished",
+          "sort": 11,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-13",
+          "path": "/work/lehna-bk/white-13.jpg",
+          "kind": "finished",
+          "sort": 12,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-14",
+          "path": "/work/lehna-bk/white-14.jpg",
+          "kind": "finished",
+          "sort": 13,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-15",
+          "path": "/work/lehna-bk/white-15.jpg",
+          "kind": "finished",
+          "sort": 14,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-16",
+          "path": "/work/lehna-bk/white-16.jpg",
+          "kind": "finished",
+          "sort": 15,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-17",
+          "path": "/work/lehna-bk/white-17.jpg",
+          "kind": "finished",
+          "sort": 16,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-18",
+          "path": "/work/lehna-bk/white-18.jpg",
+          "kind": "finished",
+          "sort": 17,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-19",
+          "path": "/work/lehna-bk/white-19.jpg",
+          "kind": "finished",
+          "sort": 18,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-white-20",
+          "path": "/work/lehna-bk/white-20.jpg",
+          "kind": "finished",
+          "sort": 19,
+          "alt": {
+            "en": "Lehna and BK on their white wedding day in Cape Town",
+            "fr": "Lehna et BK le jour de leur mariage blanc au Cap"
+          }
+        },
+        {
+          "id": "img-lehna-nothing-01",
+          "path": "/work/lehna-bk/nothing-01.jpg",
+          "kind": "finished",
+          "sort": 20,
+          "alt": {
+            "en": "nothing without you",
+            "fr": "nothing without you"
           }
         }
       ],
       "credits": [
         {
-          "id": "cr-lb-photo",
+          "id": "cr-lehna-0",
           "role": {
             "en": "Photography",
             "fr": "Photographie"
@@ -193,24 +636,1247 @@
           "sort": 0
         },
         {
-          "id": "cr-lb-dress",
-          "role": {
-            "en": "Bride's dress",
-            "fr": "Robe de la mariée"
-          },
-          "name": "Mazelle Bridal",
-          "url": "",
-          "sort": 1
-        },
-        {
-          "id": "cr-lb-plan",
+          "id": "cr-lehna-1",
           "role": {
             "en": "Wedding planner",
             "fr": "Organisatrice"
           },
           "name": "Planned by Fia",
           "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-lehna-2",
+          "role": {
+            "en": "Bride's dress",
+            "fr": "Robe de la mariée"
+          },
+          "name": "Mazelle Bridal",
+          "url": "",
           "sort": 2
+        }
+      ]
+    },
+    {
+      "id": "look-lehna-barbie",
+      "slug": "lehna-barbie",
+      "coupleId": "couple-lehna-bk",
+      "category": "reception",
+      "city": "Cape Town",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 1,
+      "title": {
+        "en": "Barbie",
+        "fr": "Barbie"
+      },
+      "story": {
+        "en": "L E H N A : Barbie. Her caption for the second look, posted by AYAMSSTYLES.",
+        "fr": "L E H N A : Barbie. Sa légende pour le second look, publiée par AYAMSSTYLES."
+      },
+      "images": [
+        {
+          "id": "img-lehna-barbie-01",
+          "path": "/work/lehna-bk/barbie-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "Lehna and BK in the Barbie look",
+            "fr": "Lehna et BK dans le look Barbie"
+          }
+        },
+        {
+          "id": "img-lehna-barbie-02",
+          "path": "/work/lehna-bk/barbie-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "Lehna and BK in the Barbie look",
+            "fr": "Lehna et BK dans le look Barbie"
+          }
+        },
+        {
+          "id": "img-lehna-barbie-03",
+          "path": "/work/lehna-bk/barbie-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "Lehna and BK in the Barbie look",
+            "fr": "Lehna et BK dans le look Barbie"
+          }
+        },
+        {
+          "id": "img-lehna-barbie-04",
+          "path": "/work/lehna-bk/barbie-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Lehna and BK in the Barbie look",
+            "fr": "Lehna et BK dans le look Barbie"
+          }
+        },
+        {
+          "id": "img-lehna-barbie-05",
+          "path": "/work/lehna-bk/barbie-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Lehna and BK in the Barbie look",
+            "fr": "Lehna et BK dans le look Barbie"
+          }
+        },
+        {
+          "id": "img-lehna-barbie-06",
+          "path": "/work/lehna-bk/barbie-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "Lehna and BK in the Barbie look",
+            "fr": "Lehna et BK dans le look Barbie"
+          }
+        }
+      ],
+      "credits": []
+    },
+    {
+      "id": "look-lehna-heiress",
+      "slug": "lehna-modern-heiress",
+      "coupleId": "couple-lehna-bk",
+      "category": "editorial",
+      "city": "Cape Town",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 2,
+      "title": {
+        "en": "The Modern Heiress",
+        "fr": "The Modern Heiress"
+      },
+      "story": {
+        "en": "L E H N A : The Modern Heiress. Cape Town, October 2026. Creative direction and bridal styling by AYAMSSTYLES. Outfit by House of Dova.",
+        "fr": "L E H N A : The Modern Heiress. Le Cap, octobre 2026. Direction créative et stylisme bridal par AYAMSSTYLES. Tenue de House of Dova."
+      },
+      "images": [
+        {
+          "id": "img-lehna-heiress-01",
+          "path": "/work/lehna-bk/heiress-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "Lehna and BK in The Modern Heiress",
+            "fr": "Lehna et BK dans The Modern Heiress"
+          }
+        },
+        {
+          "id": "img-lehna-heiress-02",
+          "path": "/work/lehna-bk/heiress-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "Lehna and BK in The Modern Heiress",
+            "fr": "Lehna et BK dans The Modern Heiress"
+          }
+        },
+        {
+          "id": "img-lehna-heiress-03",
+          "path": "/work/lehna-bk/heiress-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "Lehna and BK in The Modern Heiress",
+            "fr": "Lehna et BK dans The Modern Heiress"
+          }
+        },
+        {
+          "id": "img-lehna-heiress-04",
+          "path": "/work/lehna-bk/heiress-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Lehna and BK in The Modern Heiress",
+            "fr": "Lehna et BK dans The Modern Heiress"
+          }
+        },
+        {
+          "id": "img-lehna-heiress-05",
+          "path": "/work/lehna-bk/heiress-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Lehna and BK in The Modern Heiress",
+            "fr": "Lehna et BK dans The Modern Heiress"
+          }
+        },
+        {
+          "id": "img-lehna-heiress-06",
+          "path": "/work/lehna-bk/heiress-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "Lehna and BK in The Modern Heiress",
+            "fr": "Lehna et BK dans The Modern Heiress"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-lehna-10",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Bedge Pictures",
+          "url": "",
+          "sort": 10
+        },
+        {
+          "id": "cr-lehna-11",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Planned by Fia",
+          "url": "",
+          "sort": 11
+        },
+        {
+          "id": "cr-lehna-12",
+          "role": {
+            "en": "Bride's outfit",
+            "fr": "Tenue de la mariée"
+          },
+          "name": "House of Dova",
+          "url": "",
+          "sort": 12
+        },
+        {
+          "id": "cr-lehna-13",
+          "role": {
+            "en": "Groom's suit",
+            "fr": "Costume du marié"
+          },
+          "name": "LDM Clo",
+          "url": "",
+          "sort": 13
+        },
+        {
+          "id": "cr-lehna-14",
+          "role": {
+            "en": "Bride's makeup",
+            "fr": "Maquillage"
+          },
+          "name": "Pretty Faces by Gold",
+          "url": "",
+          "sort": 14
+        },
+        {
+          "id": "cr-lehna-15",
+          "role": {
+            "en": "Bride's hair",
+            "fr": "Cheveux"
+          },
+          "name": "A.G Fantasy",
+          "url": "",
+          "sort": 15
+        }
+      ]
+    },
+    {
+      "id": "look-gr8tful-atoghu",
+      "slug": "atoghu-gr8tful",
+      "coupleId": "couple-gr8tful",
+      "category": "traditional",
+      "city": "",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 3,
+      "title": {
+        "en": "Two cultures, one heartbeat",
+        "fr": "Two cultures, one heartbeat"
+      },
+      "story": {
+        "en": "Two cultures, one heartbeat. From the hills of the Grasslands to the heart of Yorubaland. Bride: @gr8tful_a. Groom: @official.abiolaa. Couple styling and creative direction by AYAMSSTYLES.",
+        "fr": "Two cultures, one heartbeat. Des collines des Grasslands au coeur du pays yoruba. Mariée : @gr8tful_a. Marié : @official.abiolaa. Stylisme du couple et direction créative par AYAMSSTYLES."
+      },
+      "images": [
+        {
+          "id": "img-gr8tful-01",
+          "path": "/work/gr8tful/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "gr8tful_a and official.abiolaa in atoghu",
+            "fr": "gr8tful_a et official.abiolaa en atoghu"
+          }
+        },
+        {
+          "id": "img-gr8tful-02",
+          "path": "/work/gr8tful/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "gr8tful_a and official.abiolaa in atoghu",
+            "fr": "gr8tful_a et official.abiolaa en atoghu"
+          }
+        },
+        {
+          "id": "img-gr8tful-03",
+          "path": "/work/gr8tful/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "gr8tful_a and official.abiolaa in atoghu",
+            "fr": "gr8tful_a et official.abiolaa en atoghu"
+          }
+        },
+        {
+          "id": "img-gr8tful-04",
+          "path": "/work/gr8tful/04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "gr8tful_a and official.abiolaa in atoghu",
+            "fr": "gr8tful_a et official.abiolaa en atoghu"
+          }
+        },
+        {
+          "id": "img-gr8tful-05",
+          "path": "/work/gr8tful/05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "gr8tful_a and official.abiolaa in atoghu",
+            "fr": "gr8tful_a et official.abiolaa en atoghu"
+          }
+        },
+        {
+          "id": "img-gr8tful-06",
+          "path": "/work/gr8tful/06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "gr8tful_a and official.abiolaa in atoghu",
+            "fr": "gr8tful_a et official.abiolaa en atoghu"
+          }
+        },
+        {
+          "id": "img-gr8tful-07",
+          "path": "/work/gr8tful/07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "gr8tful_a and official.abiolaa in atoghu",
+            "fr": "gr8tful_a et official.abiolaa en atoghu"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-tc-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-tc-bride",
+          "role": {
+            "en": "Bride's atoghu",
+            "fr": "Atoghu de la mariée"
+          },
+          "name": "Djec Fashion",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-tc-groom",
+          "role": {
+            "en": "Groom's atoghu",
+            "fr": "Atoghu du marié"
+          },
+          "name": "Kevin Cho",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-tc-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Temmykiaz Events",
+          "url": "",
+          "sort": 3
+        }
+      ]
+    },
+    {
+      "id": "look-akinyemi-prince",
+      "slug": "yoruba-prince-cameroonian-princess",
+      "coupleId": "couple-gr8tful",
+      "category": "traditional",
+      "city": "",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 4,
+      "title": {
+        "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+        "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+      },
+      "story": {
+        "en": "When a Yoruba prince falls in love with Cameroonian princess. The beauty of culture shines through the lens of love. Bride: @gr8tful_a. Groom: @official.abiolaa. Couple styling and creative direction by AYAMSSTYLES.",
+        "fr": "When a Yoruba prince falls in love with Cameroonian princess. La beauté de la culture passe par le regard de l'amour. Mariée : @gr8tful_a. Marié : @official.abiolaa. Stylisme du couple et direction créative par AYAMSSTYLES."
+      },
+      "images": [
+        {
+          "id": "img-prince-01",
+          "path": "/work/akinyemi/prince-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+            "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+          }
+        },
+        {
+          "id": "img-prince-02",
+          "path": "/work/akinyemi/prince-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+            "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+          }
+        },
+        {
+          "id": "img-prince-03",
+          "path": "/work/akinyemi/prince-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+            "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+          }
+        },
+        {
+          "id": "img-prince-04",
+          "path": "/work/akinyemi/prince-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+            "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+          }
+        },
+        {
+          "id": "img-prince-05",
+          "path": "/work/akinyemi/prince-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+            "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+          }
+        },
+        {
+          "id": "img-prince-06",
+          "path": "/work/akinyemi/prince-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+            "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+          }
+        },
+        {
+          "id": "img-prince-07",
+          "path": "/work/akinyemi/prince-07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "When a Yoruba prince falls in love with Cameroonian princess.",
+            "fr": "When a Yoruba prince falls in love with Cameroonian princess."
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-prince-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-prince-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Temmykiaz Events",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-prince-bride",
+          "role": {
+            "en": "Bride's atoghu",
+            "fr": "Atoghu de la mariée"
+          },
+          "name": "Djec Fashion",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-prince-groom",
+          "role": {
+            "en": "Groom's atoghu",
+            "fr": "Atoghu du marié"
+          },
+          "name": "Kevin Cho",
+          "url": "",
+          "sort": 3
+        }
+      ]
+    },
+    {
+      "id": "look-akinyemi-blue",
+      "slug": "atlantic-shores-yoruba-royalty",
+      "coupleId": "couple-gr8tful",
+      "category": "traditional",
+      "city": "Lagos",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 5,
+      "title": {
+        "en": "When Cameroon's Atlantic shores meet Yoruba royalty, a love story unfolds in enchanting shades of blue.",
+        "fr": "When Cameroon's Atlantic shores meet Yoruba royalty, a love story unfolds in enchanting shades of blue."
+      },
+      "story": {
+        "en": "When Cameroon's Atlantic shores meet Yoruba royalty, a love story unfolds in enchanting shades of blue. For the Akinyemis, the vision was to intertwine the coastal beauty of Cameroon and the regal beauty of the Yoruba people of Nigeria. Bride: @gr8tful_a. Groom: @official.abiolaa.",
+        "fr": "When Cameroon's Atlantic shores meet Yoruba royalty, a love story unfolds in enchanting shades of blue. Pour les Akinyemi, l'idée était de mêler la beauté côtière du Cameroun et la beauté royale du peuple yoruba du Nigeria. Mariée : @gr8tful_a. Marié : @official.abiolaa."
+      },
+      "images": [
+        {
+          "id": "img-blue-01",
+          "path": "/work/akinyemi/blue-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-02",
+          "path": "/work/akinyemi/blue-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-03",
+          "path": "/work/akinyemi/blue-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-04",
+          "path": "/work/akinyemi/blue-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-05",
+          "path": "/work/akinyemi/blue-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-06",
+          "path": "/work/akinyemi/blue-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-07",
+          "path": "/work/akinyemi/blue-07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-08",
+          "path": "/work/akinyemi/blue-08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-09",
+          "path": "/work/akinyemi/blue-09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-10",
+          "path": "/work/akinyemi/blue-10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-11",
+          "path": "/work/akinyemi/blue-11.jpg",
+          "kind": "finished",
+          "sort": 10,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-12",
+          "path": "/work/akinyemi/blue-12.jpg",
+          "kind": "finished",
+          "sort": 11,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-13",
+          "path": "/work/akinyemi/blue-13.jpg",
+          "kind": "finished",
+          "sort": 12,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-14",
+          "path": "/work/akinyemi/blue-14.jpg",
+          "kind": "finished",
+          "sort": 13,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        },
+        {
+          "id": "img-blue-15",
+          "path": "/work/akinyemi/blue-15.jpg",
+          "kind": "finished",
+          "sort": 14,
+          "alt": {
+            "en": "For the Akinyemis",
+            "fr": "Pour les Akinyemi"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-blue-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-blue-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Temmykiaz Events",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-blue-bride",
+          "role": {
+            "en": "Bride's outfit",
+            "fr": "Tenue de la mariée"
+          },
+          "name": "Prudential Atelier",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-blue-groom",
+          "role": {
+            "en": "Groom's agbada",
+            "fr": "Agbada du marié"
+          },
+          "name": "HRH Luxury",
+          "url": "",
+          "sort": 3
+        }
+      ]
+    },
+    {
+      "id": "look-akinyemi-pastel",
+      "slug": "pastel-perfection",
+      "coupleId": "couple-gr8tful",
+      "category": "reception",
+      "city": "Lagos",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 6,
+      "title": {
+        "en": "His Muse: Pastel Perfection",
+        "fr": "His Muse: Pastel Perfection"
+      },
+      "story": {
+        "en": "His Muse: Pastel Perfection. The Akinyemi's Love in Pastels. Bride: @gr8tful_a. Groom: @official.abiolaa. Couple styling and creative direction by AYAMSSTYLES.",
+        "fr": "His Muse: Pastel Perfection. The Akinyemi's Love in Pastels. Mariée : @gr8tful_a. Marié : @official.abiolaa. Stylisme du couple et direction créative par AYAMSSTYLES."
+      },
+      "images": [
+        {
+          "id": "img-pastel-01",
+          "path": "/work/akinyemi/pastel-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-02",
+          "path": "/work/akinyemi/pastel-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-03",
+          "path": "/work/akinyemi/pastel-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-04",
+          "path": "/work/akinyemi/pastel-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-05",
+          "path": "/work/akinyemi/pastel-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-06",
+          "path": "/work/akinyemi/pastel-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-07",
+          "path": "/work/akinyemi/pastel-07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-08",
+          "path": "/work/akinyemi/pastel-08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-09",
+          "path": "/work/akinyemi/pastel-09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-10",
+          "path": "/work/akinyemi/pastel-10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-11",
+          "path": "/work/akinyemi/pastel-11.jpg",
+          "kind": "finished",
+          "sort": 10,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-12",
+          "path": "/work/akinyemi/pastel-12.jpg",
+          "kind": "finished",
+          "sort": 11,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-13",
+          "path": "/work/akinyemi/pastel-13.jpg",
+          "kind": "finished",
+          "sort": 12,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        },
+        {
+          "id": "img-pastel-14",
+          "path": "/work/akinyemi/pastel-14.jpg",
+          "kind": "finished",
+          "sort": 13,
+          "alt": {
+            "en": "His Muse: Pastel Perfection",
+            "fr": "His Muse: Pastel Perfection"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-pastel-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-pastel-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Temmykiaz Events",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-pastel-bride",
+          "role": {
+            "en": "Bride's dress",
+            "fr": "Robe de la mariée"
+          },
+          "name": "Midegrey",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-pastel-groom",
+          "role": {
+            "en": "Groom's suit",
+            "fr": "Costume du marié"
+          },
+          "name": "LDM Clo",
+          "url": "",
+          "sort": 3
+        }
+      ]
+    },
+    {
+      "id": "look-akinyemi-bloom",
+      "slug": "full-bloom",
+      "coupleId": "couple-gr8tful",
+      "category": "weekend",
+      "city": "Lagos",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 7,
+      "title": {
+        "en": "She is an exquisite expression of femininity in full bloom.",
+        "fr": "She is an exquisite expression of femininity in full bloom."
+      },
+      "story": {
+        "en": "She is an exquisite expression of femininity in full bloom. Bride: @gr8tful_a. Groom: @official.abiolaa.",
+        "fr": "She is an exquisite expression of femininity in full bloom. Mariée : @gr8tful_a. Marié : @official.abiolaa."
+      },
+      "images": [
+        {
+          "id": "img-bloom-01",
+          "path": "/work/akinyemi/bloom-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "She is an exquisite expression of femininity in full bloom.",
+            "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        },
+        {
+          "id": "img-bloom-02",
+          "path": "/work/akinyemi/bloom-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "She is an exquisite expression of femininity in full bloom.",
+            "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        },
+        {
+          "id": "img-bloom-03",
+          "path": "/work/akinyemi/bloom-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "She is an exquisite expression of femininity in full bloom.",
+            "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        },
+        {
+          "id": "img-bloom-04",
+          "path": "/work/akinyemi/bloom-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "She is an exquisite expression of femininity in full bloom.",
+            "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        },
+        {
+          "id": "img-bloom-05",
+          "path": "/work/akinyemi/bloom-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "She is an exquisite expression of femininity in full bloom.",
+            "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        },
+        {
+          "id": "img-bloom-06",
+          "path": "/work/akinyemi/bloom-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "She is an exquisite expression of femininity in full bloom.",
+            "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        },
+        {
+          "id": "img-bloom-07",
+          "path": "/work/akinyemi/bloom-07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "She is an exquisite expression of femininity in full bloom.",
+            "fr": "She is an exquisite expression of femininity in full bloom."
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-bloom-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-bloom-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Temmykiaz Events",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-bloom-robe",
+          "role": {
+            "en": "Bride's robe",
+            "fr": "Robe de chambre de la mariée"
+          },
+          "name": "Midegrey",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-bloom-party",
+          "role": {
+            "en": "Bridesmaids",
+            "fr": "Demoiselles"
+          },
+          "name": "Robes by Tinak Atelier",
+          "url": "",
+          "sort": 3
+        }
+      ]
+    },
+    {
+      "id": "look-akinyemi-finale",
+      "slug": "the-finale-akinyemi",
+      "coupleId": "couple-gr8tful",
+      "category": "white",
+      "city": "Lagos",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 8,
+      "title": {
+        "en": "The Finale: Mr & Mrs Akinyemi",
+        "fr": "The Finale: Mr & Mrs Akinyemi"
+      },
+      "story": {
+        "en": "The Finale: Mr & Mrs Akinyemi. Bride: @gr8tful_a. Groom: @official.abiolaa. Couple styling and creative direction by AYAMSSTYLES.",
+        "fr": "The Finale: Mr & Mrs Akinyemi. Mariée : @gr8tful_a. Marié : @official.abiolaa. Stylisme du couple et direction créative par AYAMSSTYLES."
+      },
+      "images": [
+        {
+          "id": "img-finale-01",
+          "path": "/work/akinyemi/finale-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-02",
+          "path": "/work/akinyemi/finale-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-03",
+          "path": "/work/akinyemi/finale-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-04",
+          "path": "/work/akinyemi/finale-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-05",
+          "path": "/work/akinyemi/finale-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-06",
+          "path": "/work/akinyemi/finale-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-07",
+          "path": "/work/akinyemi/finale-07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-08",
+          "path": "/work/akinyemi/finale-08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-09",
+          "path": "/work/akinyemi/finale-09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        },
+        {
+          "id": "img-finale-10",
+          "path": "/work/akinyemi/finale-10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "The Finale: Mr & Mrs Akinyemi",
+            "fr": "The Finale: Mr & Mrs Akinyemi"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-finale-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Lucas Ugo Weddings",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-finale-plan",
+          "role": {
+            "en": "Wedding planner",
+            "fr": "Organisatrice"
+          },
+          "name": "Temmykiaz Events",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-finale-veil",
+          "role": {
+            "en": "Bride's veil",
+            "fr": "Voile de la mariée"
+          },
+          "name": "Midegrey",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-finale-shoes",
+          "role": {
+            "en": "Bride's shoes",
+            "fr": "Chaussures de la mariée"
+          },
+          "name": "Versace",
+          "url": "",
+          "sort": 3
+        },
+        {
+          "id": "cr-finale-groom",
+          "role": {
+            "en": "Groom's suit",
+            "fr": "Costume du marié"
+          },
+          "name": "Deji and Kola",
+          "url": "",
+          "sort": 4
+        },
+        {
+          "id": "cr-finale-dress",
+          "role": {
+            "en": "Bride's dress",
+            "fr": "Robe de la mariée"
+          },
+          "name": "haiduong_anhthomay98",
+          "url": "",
+          "sort": 5
         }
       ]
     }
@@ -586,6 +2252,26 @@
       "names": {
         "en": "Mambo and Carlton",
         "fr": "Mambo et Carlton"
+      }
+    },
+    {
+      "id": "couple-sweetest-commitment",
+      "slug": "douala-princess-and-kom-prince",
+      "sort": 2,
+      "published": true,
+      "names": {
+        "en": "A Douala Princess and her Kom Prince",
+        "fr": "Une princesse Douala et son prince Kom"
+      }
+    },
+    {
+      "id": "couple-gr8tful",
+      "slug": "mr-and-mrs-akinyemi",
+      "sort": 3,
+      "published": true,
+      "names": {
+        "en": "Mr & Mrs Akinyemi",
+        "fr": "Mr & Mrs Akinyemi"
       }
     }
   ]

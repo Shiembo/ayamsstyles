@@ -309,7 +309,7 @@ export function SettingsForm({ initial }: { initial: Settings }) {
       </label>
       <label className="flex items-center gap-2 text-sm">
         <input type="checkbox" checked={settings.showCollaborators} onChange={(event) => setSettings({ ...settings, showCollaborators: event.target.checked })} />
-        Publish the collaborators page
+        Show makers on the site
       </label>
       <button
         type="button"

@@ -17,7 +17,7 @@
   "footer": {
     "questions": "Questions",
     "policies": "Policies",
-    "collaborators": "Collaborators",
+    "collaborators": "Makers",
     "instagram": "Instagram",
     "tiktok": "TikTok",
     "rights": "All rights reserved."
@@ -41,7 +41,7 @@
     "questions": "Questions",
     "policies": "Policies",
     "words": "Words",
-    "houses": "Houses",
+    "houses": "Makers",
     "enquiries": "Enquiries",
     "settings": "Settings",
     "viewSite": "View site",
@@ -68,7 +68,7 @@
     "allServices": "All services",
     "process": "The process",
     "words": "Words",
-    "houses": "Houses and makers",
+    "houses": "Makers",
     "closingTitle": "Enquire with AYAMSSTYLES",
     "closing": "Enquire",
     "closingBody": "Date, city, and what you need.",
@@ -100,7 +100,10 @@
     "thePage": "The page",
     "theDay": "The day",
     "story": "The story",
-    "credits": "Credits"
+    "credits": "Credits",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next"
   },
   "services": {
     "title": "Services",
@@ -117,8 +120,8 @@
     "lede": "Bridal wardrobe styling."
   },
   "collaborators": {
-    "title": "Collaborators",
-    "lede": "Houses, makers, and artists AYAMSSTYLES works with.",
+    "title": "Makers",
+    "lede": "Designers, makers, and artists AYAMSSTYLES works with.",
     "empty": "Makers will be named here."
   },
   "questions": {
