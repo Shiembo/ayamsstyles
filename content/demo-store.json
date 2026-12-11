@@ -1879,6 +1879,304 @@
           "sort": 5
         }
       ]
+    },
+    {
+      "id": "look-mambo-ivory",
+      "slug": "she-wore-ivory",
+      "coupleId": "couple-mambo-carlton",
+      "category": "civil",
+      "city": "London",
+      "year": 2026,
+      "featured": false,
+      "published": true,
+      "sort": 2,
+      "title": {
+        "en": "She wore ivory. He wore pinstripes.",
+        "fr": "She wore ivory. He wore pinstripes."
+      },
+      "story": {
+        "en": "She wore ivory. He wore pinstripes. London bore witness. A love so timeless, it could have belonged to another era. Bride: @mambo_ki_. Groom: @carltoooon.",
+        "fr": "She wore ivory. He wore pinstripes. London bore witness. Un amour hors du temps, comme venu d'une autre époque. Mariée : @mambo_ki_. Marié : @carltoooon."
+      },
+      "images": [
+        {
+          "id": "img-ivory-00",
+          "path": "/work/mambo-carlton/ivory-01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-01",
+          "path": "/work/mambo-carlton/ivory-02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-02",
+          "path": "/work/mambo-carlton/ivory-03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-03",
+          "path": "/work/mambo-carlton/ivory-04.jpg",
+          "kind": "finished",
+          "sort": 3,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-04",
+          "path": "/work/mambo-carlton/ivory-05.jpg",
+          "kind": "finished",
+          "sort": 4,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-05",
+          "path": "/work/mambo-carlton/ivory-06.jpg",
+          "kind": "finished",
+          "sort": 5,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-06",
+          "path": "/work/mambo-carlton/ivory-07.jpg",
+          "kind": "finished",
+          "sort": 6,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-07",
+          "path": "/work/mambo-carlton/ivory-08.jpg",
+          "kind": "finished",
+          "sort": 7,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-08",
+          "path": "/work/mambo-carlton/ivory-09.jpg",
+          "kind": "finished",
+          "sort": 8,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-09",
+          "path": "/work/mambo-carlton/ivory-10.jpg",
+          "kind": "finished",
+          "sort": 9,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-10",
+          "path": "/work/mambo-carlton/ivory-11.jpg",
+          "kind": "finished",
+          "sort": 10,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        },
+        {
+          "id": "img-ivory-11",
+          "path": "/work/mambo-carlton/ivory-12.jpg",
+          "kind": "finished",
+          "sort": 11,
+          "alt": {
+            "en": "Mambo and Carlton in London",
+            "fr": "Mambo and Carlton in London"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-ivory-photo",
+          "role": {
+            "en": "Photography",
+            "fr": "Photographie"
+          },
+          "name": "Erhobak Studio",
+          "url": "",
+          "sort": 0
+        },
+        {
+          "id": "cr-ivory-bride",
+          "role": {
+            "en": "Bride's outfit",
+            "fr": "Tenue de la mariée"
+          },
+          "name": "Victoria Ash Couture",
+          "url": "",
+          "sort": 1
+        },
+        {
+          "id": "cr-ivory-hat",
+          "role": {
+            "en": "Bride's hat",
+            "fr": "Chapeau de la mariée"
+          },
+          "name": "Flizzy Crafts",
+          "url": "",
+          "sort": 2
+        },
+        {
+          "id": "cr-ivory-groom",
+          "role": {
+            "en": "Groom's outfit",
+            "fr": "Tenue du marié"
+          },
+          "name": "LDM Clo",
+          "url": "",
+          "sort": 3
+        }
+      ]
+    },
+    {
+      "id": "look-asha-fidelis",
+      "slug": "asha-and-fidelis",
+      "coupleId": "couple-asha-fidelis",
+      "category": "reception",
+      "city": "",
+      "year": null,
+      "featured": false,
+      "published": true,
+      "sort": 4,
+      "title": {
+        "en": "A S H A x F I D E L I S",
+        "fr": "A S H A x F I D E L I S"
+      },
+      "story": {
+        "en": "A S H A x F I D E L I S. Bride: @asha_malima.",
+        "fr": "A S H A x F I D E L I S. Mariée : @asha_malima."
+      },
+      "images": [
+        {
+          "id": "img-asha-00",
+          "path": "/work/asha-fidelis/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "A S H A and F I D E L I S",
+            "fr": "A S H A and F I D E L I S"
+          }
+        },
+        {
+          "id": "img-asha-01",
+          "path": "/work/asha-fidelis/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "A S H A and F I D E L I S",
+            "fr": "A S H A and F I D E L I S"
+          }
+        },
+        {
+          "id": "img-asha-02",
+          "path": "/work/asha-fidelis/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "A S H A and F I D E L I S",
+            "fr": "A S H A and F I D E L I S"
+          }
+        }
+      ],
+      "credits": []
+    },
+    {
+      "id": "look-fitgirl-jewel",
+      "slug": "she-found-her-jewel",
+      "coupleId": "couple-fitgirlfreddy",
+      "category": "couple",
+      "city": "",
+      "year": null,
+      "featured": false,
+      "published": true,
+      "sort": 5,
+      "title": {
+        "en": "She found her Jewel.",
+        "fr": "She found her Jewel."
+      },
+      "story": {
+        "en": "She found her Jewel. Bride: @fitgirlfreddy. Creative direction and styling by AYAMSSTYLES.",
+        "fr": "She found her Jewel. Mariée : @fitgirlfreddy. Direction créative et stylisme par AYAMSSTYLES."
+      },
+      "images": [
+        {
+          "id": "img-jewel-00",
+          "path": "/work/fitgirlfreddy/01.jpg",
+          "kind": "finished",
+          "sort": 0,
+          "alt": {
+            "en": "She found her Jewel",
+            "fr": "She found her Jewel"
+          }
+        },
+        {
+          "id": "img-jewel-01",
+          "path": "/work/fitgirlfreddy/02.jpg",
+          "kind": "finished",
+          "sort": 1,
+          "alt": {
+            "en": "She found her Jewel",
+            "fr": "She found her Jewel"
+          }
+        },
+        {
+          "id": "img-jewel-02",
+          "path": "/work/fitgirlfreddy/03.jpg",
+          "kind": "finished",
+          "sort": 2,
+          "alt": {
+            "en": "She found her Jewel",
+            "fr": "She found her Jewel"
+          }
+        }
+      ],
+      "credits": [
+        {
+          "id": "cr-jewel-dress",
+          "role": {
+            "en": "Bride's dress",
+            "fr": "Robe de la mariée"
+          },
+          "name": "Adopolra",
+          "url": "",
+          "sort": 0
+        }
+      ]
     }
   ],
   "services": [
@@ -2272,6 +2570,26 @@
       "names": {
         "en": "Mr & Mrs Akinyemi",
         "fr": "Mr & Mrs Akinyemi"
+      }
+    },
+    {
+      "id": "couple-asha-fidelis",
+      "slug": "asha-and-fidelis",
+      "sort": 4,
+      "published": true,
+      "names": {
+        "en": "A S H A and F I D E L I S",
+        "fr": "A S H A et F I D E L I S"
+      }
+    },
+    {
+      "id": "couple-fitgirlfreddy",
+      "slug": "she-found-her-jewel",
+      "sort": 5,
+      "published": true,
+      "names": {
+        "en": "She found her Jewel",
+        "fr": "She found her Jewel"
       }
     }
   ]
